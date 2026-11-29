@@ -4302,7 +4302,7 @@ body.page-open .index-btn, body.index-open .index-btn, body.is-arriving .index-b
 .os-sub { position: absolute; right: 7%; top: calc(12% + clamp(3rem, 6vw, 5.4rem)); z-index: 1; margin: 0; max-width: 22em; text-align: right;
   font: italic 400 1.15rem/1.45 var(--f-serif); color: rgba(58, 31, 43, 0.72); }
 
-.os-icons { position: absolute; left: 44px; top: 40px; z-index: 2; display: grid; grid-template-columns: repeat(3, 156px); gap: 30px 12px; }
+.os-icons { position: absolute; left: 44px; top: 40px; z-index: 2; display: grid; grid-template-columns: repeat(4, 156px); gap: 30px 12px; }
 .app-icon {
   display: flex; flex-direction: column; align-items: center; gap: 9px;
   border: 0; background: none; padding: 6px; cursor: pointer; border-radius: 18px;
@@ -4358,6 +4358,9 @@ body.page-open .index-btn, body.index-open .index-btn, body.is-arriving .index-b
 .app-no { margin: 0 0 6px; font: 600 11px/1 var(--f-sans); letter-spacing: 0.2em; text-transform: uppercase; color: rgba(58, 31, 43, 0.55); }
 .app-name { margin: 0 0 10px; font: italic 500 2rem/1.05 var(--f-serif); color: #3A1F2B; }
 .app-desc { margin: 0 0 14px; font: 400 14.5px/1.6 var(--f-sans); color: rgba(58, 31, 43, 0.8); }
+/* credit line on a window (e.g. a site built for someone else's art) */
+.app-credit { margin: 0 0 16px; padding: 10px 12px; font: 400 13px/1.5 var(--f-sans); color: rgba(58, 31, 43, 0.85); background: rgba(191, 224, 203, 0.45); border: 1.5px dashed rgba(58, 31, 43, 0.35); border-radius: 10px; }
+.app-credit strong { font-weight: 600; color: #3A1F2B; }
 .app-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 18px; padding: 0; }
 .app-tags li { font: 500 11.5px/1 var(--f-sans); padding: 6px 10px; border: 1.5px solid #3A1F2B; border-radius: 999px; background: #FBF3EC; }
 .app-open {

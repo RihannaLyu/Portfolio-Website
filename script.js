@@ -1040,7 +1040,7 @@ softwareItem.addEventListener('keydown', (e) => {
 });
 softwareClose.addEventListener('click', closeSoftware);
 
-/* the desktop inside Software & Apps: icons + dock open each app's window; the menu-bar clock ticks */
+/* the desktop inside Software & Web: icons + dock open each app's window; the menu-bar clock ticks */
 const osDesk  = document.getElementById('osDesk');
 const osClock = document.getElementById('osClock');
 let osOpenWin = null, osLastIcon = null;
