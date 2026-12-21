@@ -244,10 +244,27 @@ const pos = new THREE.Vector3(...sp.position);
 scene.updateMatrixWorld(true);                                             // objects must be in place before the first floor check
 let ground = groundAt(pos.x, pos.z, pos.y + (world.spawnSearch ?? 2), true) ?? waterY;
 if (!isFinite(ground)) ground = pos.y - (world.eye || 1.7);
-const EYE = world.eye || THREE.MathUtils.clamp(pos.y - ground, 1.6, 8);  // Dragon Door: the VR player is scaled up for the giant world
+const BASE_EYE = world.eye || THREE.MathUtils.clamp(pos.y - ground, 1.6, 8);  // Dragon Door: the VR player is scaled up for the giant world
 const STEP = world.step ?? 0.45;                                           // how high a step you climb, as a share of eye height
-const SPEED = world.speed ?? 9;
-const RADIUS = EYE * 0.14;                                                 // how close you get to a wall
+const BASE_SPEED = world.speed ?? 9;
+// Shrinking along a route (Needle in a Haystack): world.route = [[x, z, scale], …]. Your eye height, speed
+// and reach follow the scale at the nearest bit of the route, easing as you walk, like the game.
+const ROUTE = Array.isArray(world.route) && world.route.length > 1 ? world.route : null;
+function routeScale(x, z) {
+  let best = Infinity, s = 1;
+  for (let i = 0; i < ROUTE.length - 1; i++) {
+    const [ax, az, as] = ROUTE[i], [bx, bz, bs] = ROUTE[i + 1];
+    const dx = bx - ax, dz = bz - az, L2 = dx * dx + dz * dz || 1;
+    const t = THREE.MathUtils.clamp(((x - ax) * dx + (z - az) * dz) / L2, 0, 1);
+    const d = Math.hypot(ax + dx * t - x, az + dz * t - z);
+    if (d < best) { best = d; s = as + (bs - as) * t; }
+  }
+  return s;
+}
+let shrink = ROUTE ? routeScale(pos.x, pos.z) : 1;
+let EYE = BASE_EYE * shrink;
+let SPEED = BASE_SPEED * shrink;
+let RADIUS = EYE * 0.14;                                                   // how close you get to a wall
 
 // The floor under you, checked at your feet and four points around them; the highest wins, so the gaps
 // between deck planks (or between rugs and tiles) don't drop you for a frame — that was the shake.
@@ -374,6 +391,11 @@ function frame() {
     else { const px = pos.x, pz = pos.z; d.normalize().multiplyScalar(Math.min(L, Math.max(SPEED * 0.45, L * 2.2) * dt));
       tryMove(d.x, d.z); if (Math.hypot(pos.x - px, pos.z - pz) < 1e-4) glide.on = false; }   // stopped by a wall
   }
+  if (ROUTE) {                                                               // ease to the size the route asks for here
+    shrink += (routeScale(pos.x, pos.z) - shrink) * Math.min(1, dt * 1.2);
+    EYE = BASE_EYE * shrink; SPEED = BASE_SPEED * shrink; RADIUS = EYE * 0.14;
+    camera.near = Math.max(0.02, EYE * 0.02); camera.updateProjectionMatrix();
+  }
   if (move.lengthSq() > 0.0001 || glide.on) { const g = floorUnder(); if (g !== null) ground = g; }
   eyeY += (ground + EYE - eyeY) * Math.min(1, dt * 5);                     // ease onto steps, no jolts
   camera.position.set(pos.x, eyeY, pos.z);
@@ -406,6 +428,7 @@ window.focus();                                                             // W
 if (new URLSearchParams(location.search).has('debug')) {                   // ?debug: for checking the walk
   window.__dd = { camera, root, pos, look: (y, p) => { yaw = y; pitch = p; }, eye: () => eyeY, ground: () => ground, EYE, keys,
                   fly: (y) => { eyeY = y; ground = y - EYE; }, groundAt,
+                  go: (x, z) => { pos.x = x; pos.z = z; if (ROUTE) { shrink = routeScale(x, z); EYE = BASE_EYE * shrink; RADIUS = EYE * 0.14; } const g = groundAt(x, z, ground + EYE * STEP, true); if (g !== null && isFinite(g)) { ground = g; eyeY = g + EYE; } }, shrink: () => shrink,
                   pick: (x, y) => { ray.setFromCamera(new THREE.Vector2(x, y), camera); ray.far = 1000; const h = ray.intersectObjects(walk, false)[0]; if (!h) return null; const m = [].concat(h.object.material)[h.face.materialIndex ?? 0]; return { mat: m.name, point: h.point.toArray().map(v => +v.toFixed(1)), dist: +h.distance.toFixed(1) }; } };
 }
 canvas.addEventListener('pointerdown', () => window.focus());
