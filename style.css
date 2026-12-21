@@ -4872,13 +4872,14 @@ body.is-deeplink :is(.models-page, .games-page, .flowers-page, .notes-page, .sof
   clip-path: polygon(0 8%, 3% 0, 6% 9%, 9% 0, 91% 0, 94% 9%, 97% 0, 100% 8%, 100% 92%, 97% 100%, 94% 91%, 91% 100%, 9% 100%, 6% 91%, 3% 100%, 0 92%);
 }
 
-/* five islands on the phone's Video Games tab */
+/* six islands on the phone's Video Games tab */
 @media (max-width: 768px) {
-  #cityIsland    { --m-top: 1%;  --m-left: 3%;  --m-w: 44vw; }
-  #kungfuIsland  { --m-top: 12%; --m-left: 52%; --m-w: 42vw; }
-  #dragonIsland  { --m-top: 33%; --m-left: 4%;  --m-w: 46vw; }
-  #bedroomIsland { --m-top: 50%; --m-left: 51%; --m-w: 43vw; }
-  #endlessIsland { --m-top: 69%; --m-left: 5%;  --m-w: 44vw; }
+  #cityIsland    { --m-top: 0%;  --m-left: 4%;  --m-w: 40vw; }
+  #kungfuIsland  { --m-top: 9%;  --m-left: 54%; --m-w: 38vw; }
+  #dragonIsland  { --m-top: 30%; --m-left: 4%;  --m-w: 41vw; }
+  #needleIsland  { --m-top: 39%; --m-left: 53%; --m-w: 40vw; }
+  #bedroomIsland { --m-top: 60%; --m-left: 5%;  --m-w: 39vw; }
+  #endlessIsland { --m-top: 71%; --m-left: 54%; --m-w: 39vw; }
   .gv { padding: 16px 14px 22px; grid-template-rows: auto 1fr auto; }
   .gv-screen { width: 100%; }
   .gv-title { font-size: 1.7rem !important; }
@@ -4898,6 +4899,7 @@ body.is-deeplink :is(.models-page, .games-page, .flowers-page, .notes-page, .sof
 #dragonIsland  { --fd: 7.0s; --fdl: -2.2s; }
 #bedroomIsland { --fd: 6.3s; --fdl: -4.8s; }
 #endlessIsland { --fd: 7.4s; --fdl: -1.6s; }
+#needleIsland  { --fd: 6.8s; --fdl: -3.1s; }
 .games-page:has(.gv.open) .games-close { opacity: 0; pointer-events: none; }
 .gv-note:empty { visibility: hidden; }
 
