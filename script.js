@@ -598,7 +598,8 @@ function renderIndividualWorks() {
     imgContainer.className = 'individual-img-container';
 
     const img = document.createElement('img');
-    img.src = `images/Artindividuals/${work.file}`;
+    img.dataset.src = thumb(`images/Artindividuals/${work.file}`);   // a preview; loads with the page (pageload.js)
+    img.decoding = 'async';
     img.alt = work.title;
 
     const label = document.createElement('div');
@@ -616,6 +617,9 @@ function renderIndividualWorks() {
 
     individualGrid.appendChild(card);
   });
+  // if the Art page already woke up (pageload.js), its new pictures load right away
+  const ap = document.getElementById('artPage');
+  if (window.isWoken && isWoken(ap)) wakePage(ap);
 }
 
 // ── DYNAMIC SERIES STACK RENDERER ─────────────────────────
@@ -635,7 +639,7 @@ document.querySelectorAll('.series-stack').forEach(stack => {
       card.className = 'fan-card';
 
       const img = document.createElement('img');
-      img.src = `${seriesData.folder}/${file}`;
+      img.src = thumb(`${seriesData.folder}/${file}`);
       img.alt = file;
 
       let rawName = file.split('.')[0];
@@ -682,6 +686,7 @@ pieceViewer.addEventListener('click', (e) => {
 });
 
 function openPieceViewer(src, title) {
+  src = fullSize(src);                       // a gallery shows previews; the viewer shows the full picture
   pieceViewerImg.src = src;
   pieceViewerTitle.textContent = title;
   
@@ -1212,6 +1217,7 @@ const lightboxTitle = document.getElementById('lightboxTitle');
 const lightboxDesc  = document.getElementById('lightboxDesc');
 
 function openLightbox(src, title, desc) {
+  src = fullSize(src);
   lightboxImg.src           = src;
   lightboxTitle.textContent = title;
   lightboxDesc.textContent  = desc || '';
