@@ -191,6 +191,28 @@ class View {
     Object.assign(this.controls, { enableDamping: true, dampingFactor: 0.08, enablePan: false, enableZoom: this.zoom,
                                    autoRotate: false, rotateSpeed: 0.9 });
     if (!this.zoom) this.renderer.domElement.style.touchAction = 'pan-y';   // phones: sideways turns the model, up/down scrolls the page
+    // whole scenes in the close-up: a dollhouse you can get into - zoom toward the pointer as close as you like,
+    // move around (right-drag / two fingers), double-click a spot to glide there, and whatever stands between
+    // you and the spot you're looking at (walls, piles) is cut away
+    this.dollhouse = this.zoom && this.model.env;
+    if (this.dollhouse) {
+      Object.assign(this.controls, { enablePan: true, screenSpacePanning: true, zoomToCursor: true, maxPolarAngle: Math.PI * 0.49, zoomSpeed: 1.2 });
+      this.renderer.localClippingEnabled = true;
+      this.cut = new THREE.Plane(new THREE.Vector3(0, 0, -1), 0);
+      this.renderer.domElement.addEventListener('dblclick', (e) => this.focusAt(e.clientX, e.clientY));
+      let lastTap = 0;
+      this.renderer.domElement.addEventListener('pointerup', (e) => {
+        if (e.pointerType !== 'touch') return;
+        const now = performance.now(); if (now - lastTap < 320) this.focusAt(e.clientX, e.clientY); lastTap = now;
+      });
+      if (!this.el.querySelector('.m3-hint')) {
+        const hint = document.createElement('p'); hint.className = 'm3-hint';
+        hint.textContent = matchMedia('(pointer: coarse)').matches
+          ? 'pinch to zoom in · two fingers to move · double-tap to look closer'
+          : 'scroll to zoom in · right-drag to move · double-click to look closer';
+        this.el.appendChild(hint);
+      }
+    }
     // idle: a gentle sway that keeps the face toward the screen; the first drag hands it to the visitor
     this.sway = !reduced; this.t0 = performance.now();
     this.controls.addEventListener('start', () => { this.sway = false; });
@@ -198,6 +220,19 @@ class View {
     if (this.object) frame(this.object, this.camera, this.controls, this.pad, this.elev, this.swayAmp);
     this.ro = new ResizeObserver(() => this.resize()); this.ro.observe(this.el);
     this.active = true; loop();
+  }
+  // glide the view to the point under the pointer, closer in
+  focusAt(x, y) {
+    if (!this.object) return;
+    const r = this.renderer.domElement.getBoundingClientRect();
+    const ndc = new THREE.Vector2(((x - r.left) / r.width) * 2 - 1, -((y - r.top) / r.height) * 2 + 1);
+    const ray = new THREE.Raycaster(); ray.setFromCamera(ndc, this.camera);
+    const hit = ray.intersectObject(this.object, true).find(h => !this.cut || this.cut.distanceToPoint(h.point) >= 0);
+    if (!hit) return;
+    const offset = this.camera.position.clone().sub(this.controls.target);
+    const d = Math.max(this.home * 0.035, offset.length() * 0.45);
+    this.glide = { target: hit.point.clone(), cam: hit.point.clone().add(offset.setLength(d)), t: 0 };
+    this.sway = false;
   }
   stop() {
     if (!this.renderer) return;
@@ -211,6 +246,25 @@ class View {
   }
   tick() {
     if (!this.renderer) return;
+    if (this.dollhouse && this.object) {
+      if (this.home === undefined) { this.home = this.camera.position.distanceTo(this.controls.target); this.controls.minDistance = this.home * 0.01; this.controls.maxDistance = this.home * 2.5; }
+      if (this.glide) {
+        const g = this.glide; g.t = Math.min(1, g.t + 0.06); const k = 1 - Math.pow(1 - g.t, 3);
+        this.controls.target.lerp(g.target, k * 0.35 + 0.05); this.camera.position.lerp(g.cam, k * 0.35 + 0.05);
+        if (g.t >= 1 && this.camera.position.distanceTo(g.cam) < this.home * 0.002) this.glide = null;
+      }
+      const d = this.camera.position.distanceTo(this.controls.target);
+      this.camera.near = Math.max(this.home * 0.0005, d * 0.01); this.camera.far = this.home * 20; this.camera.updateProjectionMatrix();
+      // the cut: a plane facing you, a little in front of the spot you're looking at; far out it cuts nothing
+      const dir = this.controls.target.clone().sub(this.camera.position).normalize();
+      const at = this.controls.target.clone().addScaledVector(dir, -Math.min(d * 0.55, this.home * 0.6));
+      this.cut.setFromNormalAndCoplanarPoint(dir, at);
+      const planes = d < this.home * 0.8 ? [this.cut] : [];
+      if (planes.length !== this.planesOn) {
+        this.planesOn = planes.length;
+        this.object.traverse(o => { if (o.isMesh) [].concat(o.material).forEach(m => { if (m) { m.clippingPlanes = planes; m.clipShadows = true; m.needsUpdate = true; } }); });
+      }
+    }
     const dt = this.clock.getDelta();
     if (this.mixer && !reduced) this.mixer.update(dt);
     if (this.pivot) {
