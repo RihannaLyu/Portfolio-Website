@@ -5091,3 +5091,13 @@ body.is-deeplink :is(.models-page, .games-page, .flowers-page, .notes-page, .sof
   .layout-design-caption { font-size: 14px; margin-bottom: 18px; }
   .layout-design-grid { grid-template-columns: minmax(0, 1fr); gap: 18px; }
 }
+
+/* 3D Models close-up: how to get into a whole scene */
+.m3-hint {
+  position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); margin: 0; z-index: 2; pointer-events: none;
+  padding: 5px 14px 6px; background: rgba(246, 213, 142, 0.92); color: var(--sb-ink, #2b2433); border-radius: 4px;
+  font: 600 13px/1.2 var(--f-sans, 'DM Sans', sans-serif); white-space: nowrap; rotate: -1deg;
+  animation: m3HintOut 0.6s ease 9s forwards;
+}
+@keyframes m3HintOut { to { opacity: 0; } }
+@media (max-width: 768px) { .m3-hint { font-size: 12px; white-space: normal; text-align: center; width: max-content; max-width: 86%; } }
