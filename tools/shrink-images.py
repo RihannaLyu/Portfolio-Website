@@ -1,12 +1,12 @@
 """Shrinks the site's pictures for the web, keeping them high resolution: art up to 3200 px on the long side
 (JPEG quality 88, PNGs near-lossless), wall items ~2.5x their size on screen, plus ~1000 px gallery previews
-in images/_t/. Run from the site folder after adding pictures:  python tools/shrink-images.py
+in images/thumbs/. Run from the site folder after adding pictures:  python tools/shrink-images.py
 Needs Pillow and pngquant (pip install pillow pngquant-cli)."""
 import os, re, subprocess, shutil
 from PIL import Image, ImageOps
 from concurrent.futures import ProcessPoolExecutor
 Image.MAX_IMAGE_PIXELS = None
-EXCL=('images/gamedesign/secondchance','images/gamedesign/kungfugame','images/gamedesign/dragondoor','images/gamedesign/masterbedroom','images/gamedesign/needleinahaystack','images/gamedesign/world','images/3Dmodels/models','images/_t')
+EXCL=('images/gamedesign/secondchance','images/gamedesign/kungfugame','images/gamedesign/dragondoor','images/gamedesign/masterbedroom','images/gamedesign/needleinahaystack','images/gamedesign/world','images/3Dmodels/models','images/thumbs')
 html=open('index.html').read()
 wall=html[html.index('<div class="wall" id="wall">'):html.index('<div class="game-launch"')]
 intro=html[html.index('<div class="intro"'):html.index('<div id="viewport">')]
@@ -49,7 +49,7 @@ def job(p):
         res[2] = os.path.getsize(p)
         # 2. a gallery preview, for anything shown in a page
         if not home and res[2] > 220_000:
-            t = 'images/_t/' + p[len('images/'):]
+            t = 'images/thumbs/' + p[len('images/'):]
             os.makedirs(os.path.dirname(t), exist_ok=True)
             tmp = encode(im, p, t, 1000, 80)
             os.replace(tmp, t); res[3] = os.path.getsize(t)
