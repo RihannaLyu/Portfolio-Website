@@ -4413,7 +4413,7 @@ button.dock-app:hover, button.dock-app:focus-visible { transform: translateY(-10
   .app-label { font-size: 10.5px; padding: 2px 6px; white-space: normal; text-align: center; }
   .os-note { left: auto; right: 22px; bottom: 112px; width: 170px; font-size: 19px; padding: 14px 14px 16px; }
   .os-note small { font-size: 16px; }
-  .os-dock { bottom: 12px; gap: 14px; padding: 9px 16px; border-radius: 26px; }
+  .os-dock { bottom: 12px; gap: 9px; padding: 9px 12px; border-radius: 26px; }
   .dock-app { width: 50px; height: 50px; }
   /* the window is a bottom sheet */
   .app-window { left: 0; right: 0; top: auto; bottom: 0; width: auto; translate: 0 0; border-radius: 22px 22px 0 0; border-width: 2px 0 0;

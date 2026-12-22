@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Yun 韵 guzheng studio</title>
+<meta name="description" content="Guzheng lessons in Austin and online from a Carnegie Hall performer, taught in English, Chinese and Spanish.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://rihannalyu.github.io/Portfolio-Website/software/yun/">
+<meta property="og:title" content="Yun 韵 guzheng studio"><meta property="og:type" content="website"><meta property="og:url" content="https://rihannalyu.github.io/Portfolio-Website/software/yun/">
+<meta property="og:description" content="Guzheng lessons and live performance in Austin and online."><meta property="og:image" content="https://rihannalyu.github.io/Portfolio-Website/images/software/yun-thumb.jpg">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400&family=Spectral:wght@300;400&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="lake.webp" media="(min-aspect-ratio:9/10)"><link rel="preload" as="image" href="lakep.webp" media="(max-aspect-ratio:9/10)">
+<style>
+:root{color-scheme:light;--paper:#e9eeec;--wall:#f7f8f6;--ink:#1a2326;--soft:#53646a;--hair:#b3c0bd;--seal:#a5281e;--night:#0f1d24;--moon:#e4ebe8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px;scroll-behavior:smooth}
+body{margin:0;background:var(--wall);color:var(--ink);font:400 18px/1.75 Spectral,"Noto Serif SC","Songti SC",serif;overflow-x:clip}
+h1,h2,h3{font-weight:300;line-height:1.16;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,5vw,76px);line-height:1.08}h2{font-size:clamp(31px,3.3vw,46px)}h3{font-size:24px;line-height:1.3}
+p{margin:0;max-width:58ch}a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}
+.band{padding:clamp(84px,12vw,190px) max(6vw,22px)}.in{max-width:1160px;margin:auto}.g{display:grid;gap:22px;align-content:start}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 28px;border:1px solid var(--seal);background:var(--seal);color:#fff;font:400 17px/1.25 Spectral,"Noto Serif SC",serif;text-decoration:none;text-align:center;cursor:pointer;transition:background .3s,color .3s}
+.btn:hover{background:#842017}.line{background:none;border-color:currentColor;color:inherit}.line:hover{background:var(--ink);border-color:var(--ink);color:var(--wall)}
+.c{justify-items:center;text-align:center;margin-inline:auto}.c p{max-width:46ch}[hidden]{display:none!important}.row{display:flex;flex-wrap:wrap;gap:12px}
+:focus-visible{outline:2px solid var(--seal);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="yun" viewBox="60 60 880 940"><path d="M347 547Q370 543 416 545Q463 547 472 553Q480 558 495 571Q505 581 508 587Q512 593 512 605Q512 623 506 647Q499 671 500 728Q502 785 498 787Q494 789 494 820Q494 852 485 871Q477 888 463 898Q449 909 441 904Q433 900 422 900Q412 900 412 892Q412 883 404 878Q396 873 396 869Q396 865 382 851L369 838L340 843Q309 850 299 855Q289 860 287 870Q285 883 278 892Q272 902 266 902Q257 902 248 882Q240 863 239 841Q239 816 242 808Q245 801 242 780Q239 745 238 682Q236 618 239 611Q244 601 248 591Q259 560 347 547ZM386 601Q374 597 366 597Q359 597 328 600Q296 605 288 614Q280 623 279 657Q277 695 280 695Q283 695 301 682Q325 666 350 662Q374 658 389 667Q402 676 402 661Q403 654 401 635Q400 615 398 610Q396 606 386 601ZM390 777Q400 781 404 781Q409 781 409 742Q409 702 406 702Q402 702 395 710Q388 719 368 722Q349 725 333 730Q317 736 299 736Q286 736 284 738Q281 739 281 747Q281 769 298 769Q303 769 302 771Q302 773 297 782L289 797L315 788Q372 770 390 777ZM252 316Q252 300 290 329Q300 336 310 345Q322 356 325 362Q328 368 328 383Q328 396 326 402Q323 407 317 414Q300 428 279 422Q258 417 244 395Q231 376 234 360Q236 344 244 333Q252 322 252 316ZM735 306Q782 303 828 318Q851 326 862 332Q872 339 892 359Q916 384 922 398Q928 412 925 440L920 485Q917 507 912 512Q908 518 906 612Q905 705 903 711Q901 717 896 758Q891 798 884 804Q878 811 875 823Q871 845 836 888Q802 932 782 941L757 953Q746 959 734 969Q723 979 705 978Q692 977 689 974Q686 972 685 963Q684 938 661 913L644 896Q636 886 619 871Q594 851 590 846Q585 842 585 838Q585 827 641 852Q668 865 680 866Q692 868 709 859Q740 842 767 796Q794 751 802 700Q823 561 813 512Q811 499 807 438L804 377L792 364Q782 355 776 353Q769 351 746 349Q714 348 701 355Q690 361 670 364Q649 367 642 364Q635 362 643 346Q661 312 735 306ZM267 458Q328 447 338 442Q349 437 379 380Q409 323 414 312Q418 300 421 300Q424 300 424 290Q424 280 428 280Q433 280 433 273Q433 266 451 268Q470 272 484 284Q497 296 500 313Q503 326 502 332Q500 338 493 351Q482 369 478 369Q474 369 474 374Q474 378 452 402Q429 427 430 430Q432 434 496 428Q559 422 587 422Q608 422 614 424Q619 425 626 435Q639 449 640 462L641 475H674Q700 475 712 480Q724 484 741 498Q750 507 750 524Q751 540 742 550Q733 560 733 561Q733 563 736 561Q740 559 745 556Q750 553 755 549Q779 534 781 534Q783 534 783 545Q783 563 740 606Q713 635 713 638Q713 641 691 666Q669 692 662 705Q655 718 643 728Q631 739 631 744Q631 748 622 754Q614 760 604 762Q585 767 553 750Q521 734 518 718Q515 707 524 696Q532 684 543 680Q553 678 605 644L694 587L731 565L700 563Q669 560 658 550Q646 540 632 535Q602 524 602 508Q602 492 462 492Q390 493 360 496Q329 499 272 513Q215 526 191 536Q167 545 159 557Q152 567 141 573Q135 576 126 578Q117 581 111 581Q105 581 104 580Q104 577 88 558Q71 540 76 534Q81 529 83 523Q84 513 90 508Q97 504 124 494Q178 474 267 458ZM673 122Q686 111 688 111Q691 111 715 135Q752 172 746 189Q740 207 688 261L625 325Q599 352 575 368Q551 384 533 402Q507 427 507 418Q507 415 530 376Q552 338 560 328Q577 306 585 290Q589 282 598 270Q609 251 628 210Q646 169 646 161Q646 145 673 122ZM305 78Q317 71 347 81Q386 93 411 133Q419 144 420 152Q420 160 414 174Q412 179 419 180Q426 181 453 180Q494 179 502 186Q512 195 512 212Q511 228 501 237Q494 244 483 245Q472 246 422 245Q365 245 342 249Q320 253 297 267Q265 288 248 271Q239 263 242 248Q248 218 289 210Q316 205 328 202L339 200L329 186Q320 177 318 173Q317 169 318 159Q318 150 305 130Q292 111 295 96Q298 82 305 78Z"/></symbol>
+<symbol id="ts" viewBox="0 0 2000 1000"><path d="M465 287Q475 281 481 284Q502 296 502 308Q502 318 508 328Q513 338 514 346Q514 355 524 365L534 374L561 368Q588 361 606 358Q616 357 620 354Q623 352 624 344Q626 334 636 323Q647 312 655 312Q662 312 672 320Q691 334 704 338Q718 341 749 338Q791 335 793 333Q800 330 839 330Q878 330 883 334Q888 337 892 353Q897 369 898 383Q898 394 886 406Q873 417 861 417Q849 417 849 422Q849 427 814 424Q778 421 749 423L721 427L718 467L713 530Q712 552 710 628Q708 704 706 707Q704 710 704 786Q703 863 698 874Q692 885 692 905Q692 935 672 964Q652 994 639 986Q632 983 628 974Q625 964 624 875Q623 786 622 762Q621 737 616 589L613 440L596 443Q577 445 560 451Q544 457 538 457Q521 457 510 515Q501 558 482 616Q480 625 478 627Q475 629 466 642Q457 656 457 657Q457 662 423 698Q398 723 357 744Q307 769 308 761Q308 758 316 749Q346 717 374 670Q403 622 413 590Q427 541 433 488Q437 459 439 449Q441 439 443 397Q445 355 450 324Q453 305 455 298Q457 292 465 287ZM213 228Q233 224 287 226Q341 227 352 233Q362 238 384 245Q407 252 412 256Q417 261 416 274Q416 286 410 294Q405 301 405 311Q405 320 397 342Q389 364 380 379Q355 422 360 439Q370 464 344 491L329 507L276 509Q222 509 200 517Q178 525 178 546Q178 554 173 556Q167 559 154 552Q142 546 142 540Q142 534 136 525Q130 516 126 490Q123 464 117 435Q102 365 102 314Q102 287 104 280Q105 274 113 268Q124 260 130 260Q135 260 143 253Q161 243 213 228ZM305 276Q297 272 278 271Q258 270 241 273Q180 284 167 292Q160 296 164 364Q167 432 175 445Q177 450 201 444Q225 438 232 438Q238 438 256 422Q275 407 280 390Q284 374 295 341Q307 300 308 290Q310 280 305 276ZM640 73Q648 67 662 66Q675 65 678 71Q680 77 699 89Q720 103 724 109Q728 115 722 126Q716 138 716 150Q716 162 706 170Q696 179 684 177Q672 174 627 197Q582 220 571 226Q553 238 520 250Q488 263 475 263Q466 263 464 253Q463 248 467 242Q471 237 487 227Q507 212 553 168Q599 123 616 100Q633 80 640 73Z"/><path transform="translate(1000)" d="M304 418Q320 411 324 411Q329 411 341 421Q355 431 368 437Q398 453 383 502Q375 528 367 553Q351 610 345 619Q341 623 338 636Q336 650 330 654Q323 659 323 668Q323 676 308 696Q293 715 247 766Q214 801 165 842Q116 883 106 883Q96 883 90 890Q86 896 72 902Q58 908 55 906Q52 903 64 892Q77 881 92 862Q106 843 118 831Q141 807 189 738Q237 668 237 659Q237 656 248 632Q258 607 262 594Q285 507 284 506Q284 505 255 518Q211 537 175 574Q150 601 150 588Q150 583 131 566Q109 546 112 531Q116 516 147 496Q164 486 180 481Q196 476 213 466Q230 456 258 446Q286 436 286 432Q286 427 304 418ZM404 96Q419 87 446 91Q473 95 473 105Q473 112 483 125Q501 148 491 206Q486 241 484 304Q481 366 477 393Q472 414 476 427Q480 440 500 467Q510 480 514 484Q517 488 526 486Q534 484 541 478Q548 472 569 452Q612 411 654 355Q695 299 691 286Q688 277 702 274Q725 268 740 282Q751 292 765 320Q779 348 777 355Q771 368 749 388Q727 409 719 409Q713 409 679 430Q645 450 619 467Q592 484 568 496Q544 509 544 514Q544 523 602 582Q635 616 696 655Q757 694 819 721Q849 734 860 740Q871 745 874 745Q883 745 923 768Q935 775 942 786Q948 797 945 806Q943 812 918 818Q860 835 836 851Q823 860 817 861Q811 862 795 859Q760 852 714 813Q691 794 670 778Q649 763 640 754Q632 744 616 732Q600 721 590 708Q581 694 565 677Q551 663 537 645Q523 627 523 624Q523 620 511 605Q492 580 486 563Q481 553 478 558Q475 564 473 715Q473 829 472 850Q471 872 463 887Q453 906 450 916Q448 925 444 925Q440 925 440 930Q440 935 426 949Q412 963 395 964Q383 964 380 962Q376 960 371 952Q361 932 335 902Q309 871 296 864Q280 856 273 843L266 829L276 833Q287 837 316 840Q345 842 355 840Q365 837 377 825L389 813L396 619Q403 424 405 323Q407 221 409 170Q411 119 405 116Q398 113 398 106Q397 99 404 96Z"/></symbol>
+
+<clipPath id="moon" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5"/></clipPath>
+<clipPath id="begonia" clipPathUnits="objectBoundingBox"><path d="M.5 0C.68 0 .78 .07 .79 .17C.93 .18 1 .32 1 .5C1 .68 .93 .82 .79 .83C.78 .93 .68 1 .5 1C.32 1 .22 .93 .21 .83C.07 .82 0 .68 0 .5C0 .32 .07 .18 .21 .17C.22 .07 .32 0 .5 0z"/></clipPath>
+<clipPath id="octa" clipPathUnits="objectBoundingBox"><path d="M.27 0H.73L1 .2V.8L.73 1H.27L0 .8V.2z"/></clipPath>
+<clipPath id="vase" clipPathUnits="objectBoundingBox"><path d="M.34 0H.66C.68 .07 .64 .11 .64 .17C.66 .27 1 .33 1 .55C1 .76 .8 .84 .76 .92L.78 1H.22L.24 .92C.2 .84 0 .76 0 .55C0 .33 .34 .27 .36 .17C.36 .11 .32 .07 .34 0z"/></clipPath>
+</defs></svg>
+
+<style>
+header{position:fixed;inset:0 0 auto;z-index:9;display:flex;align-items:center;gap:8px 30px;padding:12px max(3vw,18px);transition:background .5s,color .5s;font-size:17px}
+header.solid{background:var(--wall)}header.roof{color:#f2f5f3}header.dark{background:var(--night);color:var(--moon)}
+.logo{display:flex;align-items:center;gap:12px;font-size:25px;line-height:1;text-decoration:none;margin-right:auto}.logo b{display:block;background:var(--seal);padding:5px;width:42px;height:44px;border-radius:3px}.logo svg{display:block;width:100%;height:100%;fill:#fff}
+nav{display:flex;gap:28px}nav a{text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline}
+.lang{display:flex}.lang button{min-width:44px;min-height:44px;background:none;border:0;color:inherit;font:400 15px Spectral,"Noto Serif SC",serif;cursor:pointer;padding:0 6px}.lang button[aria-pressed=true]{text-decoration:underline;text-underline-offset:7px;text-decoration-color:var(--seal);text-decoration-thickness:2px}
+nav .btn{display:none}#menu{display:none;min-height:44px;padding:0 4px 0 12px;background:none;border:0;color:inherit;font:400 17px Spectral,"Noto Serif SC",serif;cursor:pointer}
+@media(max-width:1060px){#menu{display:block;order:3}header{gap:8px 14px}nav{position:fixed;inset:0;z-index:-1;background:var(--wall);color:var(--ink);flex-direction:column;align-items:center;justify-content:center;gap:10px;font-size:30px;font-weight:300;visibility:hidden;opacity:0;transition:opacity .35s,visibility .35s}nav .btn{display:inline-flex;margin-top:26px;padding:10px 28px;font-size:18px}.open nav{visibility:visible;opacity:1}header.open{color:var(--ink)!important;background:none!important}}
+@media(max-width:700px){header>.btn{display:none}}
+</style>
+<header id="bar">
+<a class="logo" href="#top" aria-label="Yun 韵"><b><svg aria-hidden="true"><use href="#yun"/></svg></b>Yun</a>
+<nav id="nav"><a href="#lessons" data-t="n1">Lessons</a><a href="#events" data-t="n3">Events</a><a href="#about" data-t="n2">About</a><a href="#shop" data-t="n4">Instruments</a><a class="btn" href="#contact" data-go="call" data-t="cta">Book a free intro call</a></nav>
+<div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="zh" lang="zh" aria-pressed="false">中文</button><button type="button" data-l="es" lang="es" aria-pressed="false">ES</button></div>
+<a class="btn" href="#contact" data-go="call" data-t="cta">Book a free intro call</a>
+<button type="button" id="menu" aria-expanded="false" aria-controls="nav" data-t="m0">Menu</button>
+</header>
+
+<main id="top">
+<div id="home">
+<style>
+#gate{height:260vh;position:relative;--x:67vw;--y:60svh;--r:min(30svh,25vw)}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#f1f5f3}
+.stage picture{display:none}#water{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:pointer;user-select:none;-webkit-user-select:none}
+.nogl picture{display:block}.nogl picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 100%}.nogl #water{display:none}.nogl #plain-wall{position:absolute;inset:0;background:radial-gradient(circle at var(--x) var(--y),transparent var(--r),#6f7e82 calc(var(--r) + 1px),#6f7e82 calc(var(--r)*1.08),#eef2f0 calc(var(--r)*1.08 + 1px))}
+#probe{position:absolute;left:var(--x);top:var(--y);width:var(--r);height:0;visibility:hidden}
+#eave{will-change:transform}
+.cope{position:absolute;left:0;top:0;width:100%;height:128px;background:url(roof.webp) 50% 0/352px 128px repeat-x;pointer-events:none}
+.plaque{position:absolute;left:var(--x);top:calc(var(--y) - var(--r)*1.1 - 13px);transform:translate(-50%,-100%);width:auto;height:min(5.6svh,50px);padding:5px 14px;border:1px solid #98a6a6;outline:1px solid #c5cecc;outline-offset:3px;background:#f1f4f2;fill:#2b373b}
+#say{position:absolute;left:max(6vw,22px);top:57svh;transform:translateY(-50%);width:min(35vw,540px);display:grid;gap:20px;will-change:opacity,translate}#say .mark{height:min(37svh,24vw,400px);width:auto;aspect-ratio:88/94;margin:0 0 6px -10px;justify-self:start}#say h1{font-size:clamp(31px,3.4vw,54px)}#say p{font-size:20px;line-height:1.6;max-width:24em}
+#lake{position:absolute;left:0;right:0;top:clamp(84px,14vh,150px);text-align:center;opacity:0;pointer-events:none;padding:0 22px;display:grid;gap:10px;justify-items:center}#lake p{max-width:min(100%,23em);line-height:1.55}#lake h2{font-size:clamp(29px,2.8vw,42px)}#cue{position:absolute;left:var(--x);bottom:calc((100svh - var(--y) - var(--r)*1.1)/2 - 14px);transform:translateX(-50%);font-size:16px;color:var(--soft);white-space:nowrap}
+@media(max-width:900px),(max-aspect-ratio:1/1){#gate{--x:50vw;--y:75svh;--r:min(39vw,21svh)}.plaque{display:none}#say{top:114px;transform:none;width:auto;right:22px;gap:14px}#say p{font-size:17px;line-height:1.5}#say .line{display:none}#say .mark{height:13svh;margin:0 0 -2px -5px}#cue{display:none}}
+@media(max-width:900px) and (max-height:770px),(max-aspect-ratio:1/1) and (max-height:770px){#cue{display:none}#gate{--y:78.5svh;--r:min(39vw,18svh)}#say{top:108px;gap:8px}#say p{font-size:16px}}
+@media(max-width:900px){#say h1{font-size:clamp(28px,8.4vw,52px)}}@media(max-height:620px){.plaque,#cue{display:none}}
+</style>
+<section id="gate" aria-label="Yun">
+<div class="stage" id="stage">
+<picture><source media="(max-aspect-ratio:9/10)" srcset="lakep.webp"><img id="lakeimg" src="lake.webp" alt="A misty lake with a pavilion, a round stone bridge, a white-walled village, a pagoda and mountains" fetchpriority="high"></picture>
+<canvas id="water" aria-hidden="true"></canvas>
+<div id="lake"><h2 data-t="k0">The lake has 21 strings</h2><p data-t="h4">Touch the water, or draw across it. To the left of the bridge, the notes bend.</p></div>
+<div id="plain-wall"></div><div id="probe"></div>
+<svg class="plaque" viewBox="0 0 2000 1000" aria-hidden="true"><use href="#ts"/></svg>
+<div class="cope" id="eave"></div>
+<div id="say"><svg class="mark" viewBox="60 60 880 940" aria-hidden="true"><defs><linearGradient id="wash" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="#17211f" stop-opacity=".9"/><stop offset=".55" stop-color="#22333a" stop-opacity=".74"/><stop offset="1" stop-color="#3f5a60" stop-opacity=".42"/></linearGradient></defs><use href="#yun" fill="url(#wash)" x="60" y="60" width="880" height="940"/></svg><h1 data-t="h1">The art of the guzheng</h1>
+<p data-t="h2">Lessons and live performance in Austin and online, for every age and level.</p>
+<div class="row"><a class="btn" href="#contact" data-go="call" data-t="cta">Book a free intro call</a><a class="btn line" href="#lessons" data-t="h3">Lessons and prices</a></div></div>
+<span id="cue" data-t="h5" aria-hidden="true">Scroll to enter</span>
+</div></section>
+
+<style>
+.yun{padding-inline:0}.yun .in{padding-inline:max(6vw,22px)}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:clamp(30px,4vw,60px)}.duo figure{margin:0;display:grid;align-content:start}.duo canvas{display:block;width:100%;height:clamp(280px,33vw,520px)}
+.duo figcaption{display:grid;gap:8px;justify-items:center;text-align:center;padding:22px 22px 0}.duo figcaption p{color:var(--soft);max-width:34ch;min-height:3.1em;line-height:1.55}.duo .btn{margin-top:14px;min-width:210px}
+.yun small{display:block;text-align:center;margin-top:44px;padding:0 22px;font-size:15px;color:var(--soft)}
+@media(max-width:700px){.duo{grid-template-columns:minmax(0,1fr);gap:56px}.duo canvas{height:270px}}
+</style>
+<section class="band yun">
+<div class="in g c"><h2 data-t="y1">Yun is the sound between the notes</h2>
+<p data-t="y2">The right hand plucks a note. The left hand presses the string and makes it bend, sigh and sing. That second part is called yun, 韵. It gives the guzheng its voice, and this studio its name.</p></div>
+<div class="duo">
+<figure><canvas id="ca" role="img" aria-label="Seven red dots above still water, with nothing between them"></canvas><figcaption><h3 data-t="y6">The notes</h3><p data-t="y7">Seven notes from the right hand, and silence between them.</p><button class="btn line" type="button" id="plain" data-t="y3">Hear it plain</button></figcaption></figure>
+<figure><canvas id="cb" role="img" aria-label="The same seven dots, now the peaks of an ink-painted mountain range"></canvas><figcaption><h3 data-t="y8">The yun</h3><p data-t="y9">The same seven notes. The left hand draws the mountains between them.</p><button class="btn" type="button" id="bent" data-t="y4">Hear it with yun</button></figcaption></figure>
+</div><small data-t="y5">Both sounds are made by your browser. The real instrument is far richer.</small></section>
+
+<style>
+#lessons{background:var(--paper);padding-inline:0}#lessons .in{padding-inline:max(6vw,22px);max-width:1330px}
+.screen{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:1400px;margin:clamp(44px,6vw,84px) auto;padding:0 max(3vw,14px);perspective:2600px}
+.screen div{position:relative;min-height:clamp(620px,62vw,940px);padding:clamp(24px,2.6vw,42px) clamp(14px,1.7vw,28px);background:url(village.webp) calc(var(--i)*33.334%) calc(100% + 4vw)/400% auto no-repeat #e7ecea;border:solid #2b2320;border-width:9px 5px 13px;display:grid;gap:8px;align-content:start}
+.screen div:nth-child(odd){transform:rotateY(7deg)}.screen div:nth-child(even){transform:rotateY(-7deg)}.screen div::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(20,32,36,.13),transparent 34%)}.screen div:nth-child(even)::after{background:linear-gradient(270deg,rgba(20,32,36,.13),transparent 34%)}
+.screen dt{font-size:20px;line-height:1.3;min-height:2.6em}.screen dd{margin:0;color:#3c4b50;font-size:16px;line-height:1.5}.screen dd.big{font-size:clamp(38px,4vw,58px);line-height:1.1;color:var(--ink)}
+.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px clamp(28px,5vw,72px)}.who div{display:grid;gap:10px;align-content:start}
+.free{margin-top:clamp(70px,9vw,130px);display:grid;gap:20px;justify-items:center;text-align:center}
+@media(max-width:900px){.screen{grid-template-columns:minmax(0,1fr);perspective:none;padding:0 22px}.screen div,.screen div:nth-child(n){transform:none;min-height:0;background:none;border:0;border-top:1px solid var(--hair);padding:18px 0;grid-template-columns:minmax(0,1fr) auto;gap:2px 18px;align-items:baseline}.screen div::after{display:none}.screen dt{min-height:0;font-size:21px}.screen dd.big{font-size:32px}.screen dd:last-child{grid-column:1/-1}.screen::after{content:"";aspect-ratio:20/11.5;background:url(village.webp) center/cover;margin:16px -22px 0}.who{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="lessons">
+<div class="in g c"><h2 data-t="l1">Lessons and prices</h2><p data-t="l2">Private lessons cost the same in person, near downtown Austin, or online.</p></div>
+<dl class="screen">
+<div style="--i:0"><dt data-t="p1">30 minutes, private</dt><dd class="big">$35</dd><dd data-t="p1b">The right length for young children</dd></div>
+<div style="--i:1"><dt data-t="p2">45 minutes, private</dt><dd class="big">$50</dd><dd data-t="p2b">A good weekly pace for school-age beginners</dd></div>
+<div style="--i:2"><dt data-t="p3">60 minutes, private</dt><dd class="big">$60</dd><dd data-t="p3b">Best for adults and returning players</dd></div>
+<div style="--i:3"><dt data-t="p4">Four 60-minute lessons</dt><dd class="big">$220</dd><dd data-t="p4b">$55 a lesson when you take one a week</dd></div>
+</dl>
+<div class="in"><div class="who">
+<div><h3 data-t="w1">For your child</h3><p data-t="w2">I started at five, so I know what a small pair of hands can do. Short lessons, real melodies early, and a parent is always welcome in the room.</p></div>
+<div><h3 data-t="w3">For adult beginners</h3><p data-t="w4">Pluck an open string and it already sounds beautiful. We begin with a tune you like and add technique as you need it.</p></div>
+<div><h3 data-t="w5">For Chinese heritage families</h3><p data-t="w6">Lessons can be in Chinese, English or both. The pieces come with their stories, so the language and the culture come along with the music.</p></div>
+</div>
+<div class="free"><h2 data-t="c1">Start with a free 15-minute call</h2><p data-t="c2">Tell me who the lessons are for and what you would love to play. I will suggest a lesson length and explain how to get an instrument. No payment, no commitment.</p><a class="btn" href="#contact" data-go="call" data-t="cta">Book a free intro call</a></div></div>
+</section>
+
+<style>
+.ev{position:relative;background:linear-gradient(#253840,#25384000) 0 calc(100% - 42.4vw)/100% 14vw no-repeat,#253840 url(night.webp) 50% 100%/100% auto no-repeat;color:var(--moon);min-height:calc(56vw + clamp(150px,600px - 21vw,420px));padding:clamp(96px,9vw,150px) max(6vw,22px);display:grid}
+.ev .g{justify-self:end;width:min(100%,430px)}.ev .big{font-size:44px;line-height:1.2}
+@media(max-width:820px){.ev .g{justify-self:start}}@media(max-aspect-ratio:9/10){.ev{background:#23343d url(nightp.webp) 50% 100%/max(100%,520px) auto no-repeat;min-height:calc(max(150vw,780px) + 370px)}}
+</style>
+<div class="night"><section class="ev" id="events"><div class="g"><h2 data-t="e1">Live guzheng for your event</h2><p data-t="e2">Lunar New Year parties, company celebrations, weddings, galleries and restaurant evenings. Tell me the date, the place and the mood, and I will build the set around it.</p>
+<p><span data-t="e4">From</span> <span class="big">$200</span> <span data-t="e5">an hour, in the Austin area</span></p><div><a class="btn line" href="#contact" data-go="event" data-t="e3">Ask about a date</a></div></div></section></div>
+
+<style>
+.win{margin:0;display:grid;gap:18px;justify-items:center}.win .f{position:relative;width:100%;background:linear-gradient(135deg,#87959700,#879597 0,#465458);clip-path:var(--c)}.win .f span{position:absolute;inset:3.2%;clip-path:var(--c);background:var(--p);background-size:cover}.win figcaption{font-size:15px;line-height:1.45;color:var(--soft);text-align:center;max-width:34ch}
+.about .in{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:50px clamp(40px,8vw,120px);align-items:center}.about .f{aspect-ratio:1}
+@media(max-width:760px){.about .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band about" id="teacher"><div class="in">
+<figure class="win" style="--c:url(#moon);--p:url(pagoda.webp) center"><div class="f"><span></span></div><figcaption data-t="a0">Photo coming soon</figcaption></figure>
+<div class="g"><h2 data-t="t1">Your teacher</h2><p data-t="t2">I'm Rihanna Lyu. I have played the guzheng since I was five, and I teach children and adults in English, Chinese and Spanish.</p><div><a class="btn line" href="#about" data-t="t3">More about me</a></div></div>
+</div></section>
+
+<style>
+.clips .cope{height:92px;background-position:50% 100%}.clips{position:relative;background:linear-gradient(#fcfdfb,#eef1ef);padding-top:clamp(130px,14vw,220px)}
+.reel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,6vw,90px);margin-top:clamp(40px,6vw,80px)}.reel .f{aspect-ratio:3/4}
+.reel i{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px;border-radius:50%;background:rgba(247,248,246,.92)}.reel i::after{content:"";position:absolute;left:25px;top:20px;border:11px solid transparent;border-left:17px solid var(--seal);border-right:0}
+@media(max-width:700px){.reel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-22px;padding-inline:22px;scroll-padding:22px}.reel .win{flex:0 0 72%;scroll-snap-align:start}}
+</style>
+<section class="band clips" id="clips"><div class="cope"></div><div class="in">
+<div class="g c"><h2 data-t="v1">Heard on the streets of Austin</h2><p data-t="v2">An old instrument in the open air.</p></div>
+<div class="reel" tabindex="0" role="group" aria-label="Video clips">
+<figure class="win" style="--c:url(#octa);--p:url(lakep.webp) 80% 72%/210%"><div class="f"><span style="background-size:210%"></span></div><figcaption data-t="v3">Video coming soon</figcaption></figure>
+<figure class="win" style="--c:url(#begonia);--p:url(lake.webp) 27% 40%"><div class="f"><span style="background-size:auto 175%"></span></div><figcaption data-t="v4">Video coming soon</figcaption></figure>
+<figure class="win" style="--c:url(#vase);--p:url(nightp.webp) 60% 60%"><div class="f"><span style="background-size:150%"></span></div><figcaption data-t="v5">Video coming soon</figcaption></figure>
+</div></div></section>
+
+<style>
+#shop{background:#fff}.show{display:block;width:min(100%,1000px);height:auto;margin:clamp(10px,2vw,30px) auto clamp(20px,4vw,50px)}
+.goods{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px clamp(22px,3.6vw,52px)}.goods li{display:grid;gap:10px;grid-template-rows:auto 1fr auto}.goods p{font-size:17px;line-height:1.6;color:var(--soft)}.goods button{justify-self:start;min-height:44px;padding:4px 0;border:0;background:none;color:var(--seal);font:400 17px/1.3 Spectral,"Noto Serif SC",serif;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px;cursor:pointer;text-align:left}.goods button:hover{color:var(--ink)}
+@media(max-width:700px){.goods{grid-template-columns:minmax(0,1fr);gap:28px}}
+</style>
+<section class="band" id="shop"><div class="in">
+<div class="g c"><h2 data-t="s1">Instruments and books</h2><p data-t="s2">Guzhengs and textbooks from China, opening soon. Join the waitlist to hear first about models, prices and delivery.</p></div>
+<img class="show" src="zheng.webp" width="1800" height="1120" loading="lazy" alt="Illustration of a 21-string guzheng on its wooden stands">
+<ul class="goods">
+<li><h3 data-t="g1">Full-size guzheng</h3><p data-t="g2">The standard 21-string instrument, for home practice and the stage.</p><button type="button" data-go="waitlist" data-item="0" data-t="g0">Join the waitlist</button></li>
+<li><h3 data-t="g5">Textbooks</h3><p data-t="g6">Beginner methods and pieces, with help reading Chinese notation.</p><button type="button" data-go="waitlist" data-item="1" data-t="g0">Join the waitlist</button></li>
+<li><h3 data-t="g7">Picks and accessories</h3><p data-t="g8">Finger picks, tape, spare strings, stands and covers.</p><button type="button" data-go="waitlist" data-item="2" data-t="g0">Join the waitlist</button></li>
+</ul></div></section>
+
+<style>
+.faq{background:var(--paper)}.faq .in{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:34px 60px}
+details{border-top:1px solid var(--hair)}details:last-child{border-bottom:1px solid var(--hair)}summary{cursor:pointer;padding:20px 0;font-size:22px;line-height:1.35;display:flex;justify-content:space-between;gap:16px;list-style:none}summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--seal);font-size:26px;line-height:1}details[open] summary::after{content:"–"}details p{padding:0 0 24px}
+@media(max-width:760px){.faq .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band faq" id="questions"><div class="in"><h2 data-t="q0">Before you begin</h2><div>
+<details open><summary data-t="q1">Do I need my own guzheng?</summary><p data-t="q2">Not for the free call. For regular lessons you will need one to practice on at home, and we will talk through your options before you spend anything.</p></details>
+<details><summary data-t="q3">Do I need to read music?</summary><p data-t="q4">No. Most guzheng music uses numbers instead of notes on a staff, and most people find it quicker to learn. I will show you from the first lesson.</p></details>
+<details><summary data-t="q5">Do I need long fingernails?</summary><p data-t="q6">No. Players tape small picks to their fingers.</p></details>
+<details><summary data-t="q7">Where are the lessons?</summary><p data-t="q8">In person near downtown Austin, or online by video. I will send the exact address once we have set a time.</p></details>
+</div></div></section>
+
+<style>
+.contact{background:linear-gradient(#0d1a20,#132630 40%,#0c171d);color:var(--moon);color-scheme:dark}
+.contact .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:44px clamp(36px,8vw,120px)}
+.night .line:hover{background:var(--moon);border-color:var(--moon);color:var(--night)}.night :focus-visible{outline-color:#f0c9a0}
+.mail{font-size:20px;overflow-wrap:anywhere}
+form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}label,legend{display:grid;gap:4px;padding:0}.w{grid-column:1/-1}
+input:not([type=checkbox]),select,textarea{width:100%;min-height:50px;padding:10px 2px;border:0;border-bottom:1px solid #7f979c;border-radius:0;background:transparent;color:var(--moon);font:400 18px/1.4 Spectral,"Noto Serif SC",serif}select option{background:var(--night);color:var(--moon)}textarea{min-height:110px;resize:vertical}
+fieldset{border:0;padding:0;margin:0;display:grid;gap:2px}fieldset[hidden]{display:none}fieldset label{display:flex;align-items:center;gap:12px;min-height:44px}input[type=checkbox]{width:21px;height:21px;accent-color:#d9e4e0}
+#done{margin-top:30px;background:var(--wall);color:var(--ink);padding:28px;display:grid;gap:16px;color-scheme:light}#done[hidden]{display:none}#done pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;line-height:1.55;border-top:1px solid var(--hair);padding-top:16px}#done .line:hover{background:var(--ink);color:#fff}
+footer{background:#0c171d;color:var(--moon);padding:50px max(6vw,22px)}footer .in{display:flex;flex-wrap:wrap;gap:18px 40px;align-items:center;justify-content:space-between}
+@media(max-width:820px){.contact .in{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){form{grid-template-columns:minmax(0,1fr)}}
+</style>
+</div>
+
+<style>
+.peak{position:relative;height:min(88svh,62vw);min-height:560px;overflow:hidden;background:#e7ecea}.peak img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:12% 100%;-webkit-mask:linear-gradient(#000 70%,transparent);mask:linear-gradient(#000 70%,transparent)}.peak{background:linear-gradient(#e7ecea 60%,var(--wall))}
+.peak div{position:absolute;left:31%;top:clamp(120px,21svh,220px);display:grid;gap:12px}.peak p{font-size:20px}
+.bio{padding-top:clamp(50px,6vw,90px)}.bio .in{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:50px clamp(40px,8vw,120px);align-items:center}.bio .f{aspect-ratio:3/4}.bio .win{max-width:400px;width:100%;justify-self:end}
+.done{background:var(--paper)}.done dl{margin:clamp(34px,4vw,60px) 0 0}.done dl div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:4px 40px;padding:26px 0;border-top:1px solid var(--hair);align-items:baseline}.done dl div:last-child{border-bottom:1px solid var(--hair)}.done dt{font-size:27px;font-weight:300;line-height:1.3}.done dd{margin:0}
+@media(max-width:760px){.bio .in,.done dl div{grid-template-columns:minmax(0,1fr)}.bio .win{justify-self:center;max-width:300px}.peak{height:78svh}.peak img{object-position:9% 100%}.peak div{left:22px;right:22px;top:100px}}
+</style>
+<div id="about" hidden>
+<section class="peak"><img src="peaks.webp" alt="A pagoda above a sea of mist, with mountains beyond" loading="lazy"><div><h1>Rihanna Lyu</h1><p data-t="b1">Guzheng performer and teacher, Austin</p></div></section>
+<section class="band bio"><div class="in"><div class="g"><h2 data-t="b2">A life with 21 strings</h2>
+<p data-t="b3">I began playing the guzheng at five. It is a Chinese zither with more than two thousand years of music behind it, and I have never stopped finding new things in it.</p>
+<p data-t="b4">Today I perform for celebrations and dinners around Austin, play outdoors downtown, and teach students of every age. I want the instrument to feel at home here, whether you grew up hearing it or have only just met it.</p></div>
+<figure class="win" style="--c:url(#octa);--p:url(lakep.webp)"><div class="f"><span style="background-size:210%;background-position:80% 72%"></span></div><figcaption data-t="b5">Photo coming soon</figcaption></figure></div></section>
+<section class="band done"><div class="in"><h2 data-t="b6">Performances and awards</h2><dl>
+<div><dt data-t="r1">Carnegie Hall, New York</dt><dd data-t="r2">Performed in my senior year of high school, as a competition winner</dd></div>
+<div><dt data-t="r3">American Protégé competition</dt><dd data-t="r4">Winner, string instruments</dd></div>
+<div><dt data-t="r5">Facebook, downtown Austin</dt><dd data-t="r6">Performer at the office's Chinese New Year celebration</dd></div>
+<div><dt data-t="r7">1618 Asian Fusion, Austin</dt><dd data-t="r8">Special guest performer at monthly dinner parties</dd></div>
+<div><dt data-t="r9">Languages</dt><dd data-t="r0">English, Chinese and Spanish</dd></div></dl></div></section>
+</div>
+
+<div class="night" id="night">
+<section class="band contact" id="contact"><div class="in">
+<div class="g"><h2 data-t="k1">Tell me what you'd like to play</h2><p data-t="k2">Choose what you need and send me a few details. We will find a time that suits you.</p><p data-t="k3">Prefer to write directly?</p><a class="mail" href="mailto:rihannalyu@gmail.com">rihannalyu@gmail.com</a></div>
+<div><form id="ask">
+<label class="w" for="type"><span data-t="i1">What would you like?</span><select id="type"><option value="call" data-t="o1">A free intro call about lessons</option><option value="event" data-t="o3">A performance at my event</option><option value="waitlist" data-t="o4">The instrument and book waitlist</option></select></label>
+<fieldset class="w" id="items" hidden><legend data-t="i0">Tell me about</legend>
+<label for="w0"><input type="checkbox" id="w0"><span data-t="g1">Full-size guzheng</span></label><label for="w1"><input type="checkbox" id="w1"><span data-t="g5">Textbooks</span></label><label for="w2"><input type="checkbox" id="w2"><span data-t="g7">Picks and accessories</span></label></fieldset>
+<label for="name"><span data-t="i2">Your name</span><input id="name" autocomplete="name" required></label>
+<label for="email"><span data-t="i3">Your email</span><input id="email" type="email" autocomplete="email" required></label>
+<label class="w" for="msg"><span data-t="i4">Good times to talk, the student's age, your event date, or anything else</span><textarea id="msg"></textarea></label>
+<div class="w"><button class="btn" data-t="i5">Prepare my message</button></div></form>
+<div id="done" role="status" tabindex="-1" hidden><h3 id="doneT"></h3><p id="doneP"></p><div class="row" id="doneB"><a class="btn" id="open" data-t="d3">Open in my email app</a><button class="btn line" type="button" id="copy" data-t="d4">Copy message</button></div><pre id="text"></pre></div>
+</div>
+</div></section>
+<footer><div class="in"><a class="logo" href="#top" aria-label="Yun 韵"><b><svg aria-hidden="true"><use href="#yun"/></svg></b>Yun</a><span data-t="z1">The guzheng studio of Rihanna Lyu, Austin, Texas</span><a href="mailto:rihannalyu@gmail.com">rihannalyu@gmail.com</a></div></footer>
+</div>
+</main>
+
+<script>
+{
+/* When this site moves to its own domain, paste a form address here (for example from Formspree).
+   Messages will then be sent from the page. Until then, visitors send them from their own email. */
+const FORM_URL="";
+const MAIL="rihannalyu@gmail.com";
+const $=i=>document.getElementById(i);
+
+/* ---------- Languages: key:[Chinese, Spanish]. English is read from the page. ---------- */
+const T={
+n1:["课程","Clases"],n2:["关于我","Sobre mí"],n3:["演出","Eventos"],n4:["乐器","Instrumentos"],
+cta:["预约免费咨询","Reserva una llamada gratis"],
+h1:["跟登上卡\u2060内\u2060基\u2060音\u2060乐\u2060厅的演\u2060奏\u2060者学\u2060古\u2060筝","Aprende guzheng con una intérprete del Carnegie Hall"],
+h2:["奥斯汀一对一课、线上课与小组课，儿童和成人都欢迎，零基础也可以。中文、英文或西班牙文授课。","Clases particulares, en línea y en grupo en Austin, para niños y adultos. No necesitas saber música. En español, inglés o chino."],
+h3:["查看课程与价格","Ver clases y precios"],
+h4:["轻触水面，或在水上划过。桥的左边，音会弯。","Toca el agua o desliza sobre ella. A la izquierda del puente, las notas se curvan."],k0:["一湖二十一弦","El lago tiene 21 cuerdas"],
+y1:["韵，是音与音之间的声音","Yun es el sonido entre las notas"],
+y2:["右手弹出音，左手按弦，让音弯曲、叹息、歌唱。这就是“韵”。古筝因此像人声一样动人，这也是我想教给你的。","La mano derecha pulsa la nota. La izquierda presiona la cuerda y la hace curvarse, suspirar y cantar. A eso se le llama yun, 韵. Es lo que hace que el guzheng suene como una voz, y es lo que enseño."],
+y3:["听没有韵的","Escúchalo sin yun"],y4:["听有韵的","Escúchalo con yun"],
+y5:["两段声音都由浏览器合成，真正的古筝要丰富得多。","Tu navegador genera ambos sonidos. El instrumento real es mucho más rico."],
+l1:["课程与价格","Clases y precios"],l2:["首批学生的开课价。一对一课无论在奥斯汀市中心附近面授还是线上，价格相同。","Tarifas de apertura para mis primeros alumnos. Las clases particulares cuestan lo mismo en persona, cerca del centro de Austin, o en línea."],
+p1:["一对一，30 分钟","Particular, 30 minutos"],p1b:["适合年纪小的孩子","La duración ideal para niños pequeños"],
+p2:["一对一，45 分钟","Particular, 45 minutos"],p2b:["适合学龄初学者每周上一次","Buen ritmo semanal para principiantes en edad escolar"],
+p3:["一对一，60 分钟","Particular, 60 minutos"],p3b:["适合成人和重新拾琴的学生","Lo mejor para adultos y para quienes retoman el instrumento"],
+p4:["四节 60 分钟课","Cuatro clases de 60 minutos"],p4b:["每周一节，每节 55 美元","$55 por clase si tomas una a la semana"],
+
+c1:["先来一次 15 分钟的免费咨询","Empieza con una llamada gratis de 15 minutos"],
+c2:["告诉我是谁想学、最想弹什么。我会建议合适的课时，并说明怎样准备乐器。不收费，也没有任何约束。","Cuéntame para quién son las clases y qué te encantaría tocar. Te sugeriré una duración y te explicaré cómo conseguir un instrumento. Sin pago ni compromiso."],
+w1:["给孩子","Para tu hijo o hija"],w2:["我五岁开始学琴，知道小手能做到什么。课时短，早早就能弹出真正的旋律，家长随时可以旁听。","Empecé a los cinco años, así que sé lo que pueden hacer unas manos pequeñas. Clases cortas, melodías de verdad desde pronto, y los padres siempre pueden estar presentes."],
+w3:["给成人初学者","Para adultos principiantes"],w4:["随手拨一根空弦就已经很好听。我们从你喜欢的曲子开始，需要什么技巧再学什么。","Pulsa una cuerda al aire y ya suena hermosa. Empezamos con una melodía que te guste y añadimos técnica según la necesites."],
+w5:["给华裔家庭","Para familias de origen chino"],w6:["可以用中文、英文或双语上课。每首曲子都有故事，语言和文化就跟着音乐一起学到了。","Las clases pueden ser en chino, inglés o ambos. Las piezas vienen con sus historias, así que el idioma y la cultura acompañan a la música."],
+a0:["照片即将上线","Foto muy pronto"],
+v1:["在奥斯汀街头听见古筝","En las calles de Austin"],v2:["古老的乐器，露天的舞台，路过的你。","Un instrumento antiguo, al aire libre, para quien pase por ahí."],
+v3:["视频即将上线","Video muy pronto"],v4:["视频即将上线","Video muy pronto"],v5:["视频即将上线","Video muy pronto"],
+e1:["为你的活动现场演奏古筝","Guzheng en vivo para tu evento"],
+e2:["春节聚会、公司庆典、婚礼、画廊和餐厅之夜。告诉我日期、地点和想要的气氛，我来安排曲目。","Fiestas de Año Nuevo lunar, celebraciones de empresa, bodas, galerías y noches de restaurante. Dime la fecha, el lugar y el ambiente, y armaré el repertorio a tu medida."],
+e3:["询问档期","Consultar una fecha"],e4:["起价","Desde"],e5:["每小时，奥斯汀地区","por hora, en el área de Austin"],
+s1:["由演奏者挑选的乐器和教材","Instrumentos y libros elegidos por una intérprete"],
+s2:["我正在联系从中国订购古筝和教材，目前尚未开售。加入候补名单，就能最先收到型号、价格和送货信息。","Estoy gestionando guzhengs y libros desde China. Todavía no hay nada a la venta. Únete a la lista de espera y serás de los primeros en conocer modelos, precios y envíos."],
+g0:["加入候补名单","Unirme a la lista"],g1:["标准古筝","Guzheng de tamaño completo"],g2:["标准二十一弦，适合在家练习和登台演出。","El instrumento estándar de 21 cuerdas, para practicar en casa y para el escenario."],
+
+g5:["教材","Libros de texto"],g6:["入门教程和曲集，并帮你读懂中文谱。","Métodos y piezas para principiantes, con ayuda para leer la notación china."],
+g7:["义甲与配件","Púas y accesorios"],g8:["义甲、胶布、备用琴弦、琴架和琴罩。","Púas para los dedos, cinta, cuerdas de repuesto, soportes y fundas."],
+q0:["开始之前","Antes de empezar"],q1:["需要自己有古筝吗？","¿Necesito mi propio guzheng?"],q2:["免费咨询时不需要。正式上课后，你需要一台琴在家练习。花钱之前，我们会先一起看看有哪些选择。","Para la llamada gratis, no. Para las clases regulares necesitarás uno para practicar en casa, y veremos tus opciones antes de que gastes nada."],
+q3:["需要会看谱吗？","¿Necesito leer música?"],q4:["不需要。古筝多用简谱，以数字记音，大多数人觉得更容易上手。第一节课我就会教你。","No. La mayoría de la música para guzheng usa números en lugar de pentagrama, y a casi todos les resulta más rápido de aprender. Te lo enseño desde la primera clase."],
+q5:["需要留长指甲吗？","¿Necesito uñas largas?"],q6:["不需要。演奏时用胶布把义甲缠在手指上。","No. Los intérpretes se fijan pequeñas púas en los dedos con cinta."],
+q7:["在哪里上课？","¿Dónde son las clases?"],q8:["在奥斯汀市中心附近面授，或通过视频线上上课。约好时间后，我会把具体地址发给你。","En persona cerca del centro de Austin, o en línea por video. Te enviaré la dirección exacta cuando acordemos la hora."],
+k1:["告诉我你想弹什么","Cuéntame qué te gustaría tocar"],k2:["选择你需要的，再写几句说明。我们一起找个合适的时间。","Elige lo que necesitas y dame algunos detalles. Buscaremos una hora que te venga bien."],k3:["想直接写信？","¿Prefieres escribirme directamente?"],
+i0:["我想了解","Quiero saber sobre"],i1:["你需要什么？","¿Qué te gustaría?"],o1:["关于课程的免费咨询","Una llamada gratis sobre las clases"],o3:["为我的活动演奏","Una actuación en mi evento"],o4:["乐器和教材候补名单","La lista de espera de instrumentos y libros"],
+i2:["姓名","Tu nombre"],i3:["邮箱","Tu correo"],i4:["方便通话的时间、学生年龄、活动日期，或其他想说的","Buenas horas para hablar, edad del alumno, fecha del evento o lo que quieras contarme"],i5:["生成我的留言","Preparar mi mensaje"],
+d1:["留言写好了，请从你的邮箱发出","Tu mensaje está listo. Envíalo desde tu correo"],d2:["打开邮件应用，或复制下面的内容发到 rihannalyu@gmail.com。","Abre tu aplicación de correo, o copia el texto y envíalo a rihannalyu@gmail.com."],d3:["打开邮件应用","Abrir mi correo"],d4:["复制留言","Copiar mensaje"],d5:["已复制","Copiado"],d6:["请选中下方文字复制","Selecciona el texto de abajo para copiarlo"],
+d7:["留言已发送","Mensaje enviado"],d8:["我会回复到你填写的邮箱。","Te responderé al correo que indicaste."],
+z1:["Rihanna Lyu 的古筝工作室，美国德州奥斯汀","El estudio de guzheng de Rihanna Lyu, Austin, Texas"]};
+Object.assign(T,{
+y6:["音","Las notas"],y7:["右手弹出七个音，音与音之间是寂静。","Siete notas de la mano derecha, y silencio entre ellas."],y8:["韵","El yun"],y9:["同样的七个音，左手画出其间的山峦。","Las mismas siete notas. La mano izquierda dibuja las montañas entre ellas."],
+h1:["筝声入山水","El arte del guzheng"],h2:["奥斯汀面授与线上课程，现场演出。不限年龄，不限程度。","Clases y música en vivo en Austin y en línea, para todas las edades y niveles."],h3:["课程与价格","Clases y precios"],h5:["向下滚动，走进园中","Desliza para entrar"],
+m0:["菜单","Menú"],a0:["照片即将上线","Foto muy pronto"],
+y2:["右手弹出音，左手按弦，让音弯曲、叹息、歌唱。这就是“韵”。古筝因此像人声一样动人，工作室也因此得名。","La mano derecha pulsa la nota. La izquierda presiona la cuerda y la hace curvarse, suspirar y cantar. A eso se le llama yun, 韵. Es lo que hace que el guzheng suene como una voz, y da nombre a este estudio."],
+l2:["一对一课无论在奥斯汀市中心附近面授还是线上，价格相同。","Las clases particulares cuestan lo mismo en persona, cerca del centro de Austin, o en línea."],
+s1:["乐器与教材","Instrumentos y libros"],s2:["来自中国的古筝与教材，即将开售。加入候补名单，最先收到型号、价格和送货信息。","Guzhengs y libros de China, muy pronto. Únete a la lista de espera para ser de los primeros en conocer modelos, precios y envíos."],
+v2:["古老的乐器，露天的舞台。","Un instrumento antiguo al aire libre."],
+t1:["你的老师","Tu profesora"],t2:["我是 Rihanna Lyu，五岁开始学古筝，用中文、英文和西班牙文教儿童与成人。","Soy Rihanna Lyu. Toco el guzheng desde los cinco años y enseño a niños y adultos en español, inglés y chino."],t3:["更多关于我","Más sobre mí"],
+b1:["古筝演奏者、教师，奥斯汀","Intérprete y profesora de guzheng, Austin"],b2:["与二十一弦相伴","Una vida con 21 cuerdas"],
+b3:["我五岁开始学古筝。这件乐器承载着两千多年的音乐，至今仍不断带给我新的发现。","Empecé a tocar el guzheng a los cinco años. Es una cítara china con más de dos mil años de música detrás, y nunca he dejado de descubrir cosas nuevas en ella."],
+b4:["如今我在奥斯汀的庆典和晚宴上演奏，也在市中心的户外演奏，并教授各个年龄的学生。无论你从小听着筝声长大，还是刚刚认识它，我都希望古筝在这里有一个家。","Hoy toco en celebraciones y cenas en Austin, al aire libre en el centro, y enseño a alumnos de todas las edades. Quiero que el instrumento se sienta en casa aquí, tanto si creciste escuchándolo como si acabas de conocerlo."],
+b5:["照片即将上线","Foto muy pronto"],b6:["演出与奖项","Actuaciones y premios"],
+r1:["纽约卡内基音乐厅","Carnegie Hall, Nueva York"],r2:["高中最后一年，以比赛获奖者身份登台演出","Actué en mi último año de preparatoria, como ganadora de un concurso"],
+r3:["American Protégé 比赛","Concurso American Protégé"],r4:["弦乐组获奖者","Ganadora, instrumentos de cuerda"],
+r5:["Facebook 奥斯汀市中心办公室","Facebook, centro de Austin"],r6:["春节庆祝活动演奏者","Intérprete en la celebración del Año Nuevo chino de la oficina"],
+r7:["奥斯汀 1618 Asian Fusion","1618 Asian Fusion, Austin"],r8:["每月晚宴特邀演奏嘉宾","Invitada especial en cenas mensuales"],
+r9:["语言","Idiomas"],r0:["中文、英文、西班牙文","Español, inglés y chino"]});
+const EN={d1:"Your message is ready. Send it from your email",d2:"Open your email app, or copy the text below and send it to rihannalyu@gmail.com.",d5:"Copied",d6:"Select the text below to copy it",d7:"Message sent",d8:"I will reply to the email address you gave."};
+const els=[...document.querySelectorAll("[data-t]")];for(const e of els)EN[e.dataset.t]??=e.textContent;
+let lang="en";const t=k=>lang=="en"?EN[k]:T[k][lang=="zh"?0:1];
+function setLang(l){lang=l;document.documentElement.lang=l=="zh"?"zh-Hans":l;for(const e of els)e.textContent=t(e.dataset.t);
+ document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l==l));if(!$("done").hidden)compose();try{localStorage.setItem("yun-lang",l)}catch{}}
+document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+
+/* ---------- Form ---------- */
+const showItems=()=>$("items").hidden=$("type").value!="waitlist";
+$("type").addEventListener("change",showItems);
+document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>{$("type").value=b.dataset.go;if(b.dataset.item)$("w"+b.dataset.item).checked=true;$("type").dispatchEvent(new Event("input",{bubbles:true}));showItems();if(b.tagName=="BUTTON")$("contact").scrollIntoView()}));
+let sent=false;
+function compose(){const s=$("type"),want=[0,1,2].filter(i=>$("w"+i).checked).map(i=>t(["g1","g5","g7"][i]));
+ const topic=s.selectedOptions[0].textContent;
+ const body=[topic,s.value=="waitlist"&&want.length?t("i0")+": "+want.join(", "):"",t("i2")+": "+$("name").value.trim(),t("i3")+": "+$("email").value.trim(),$("msg").value.trim()].filter(Boolean).join("\n");
+ $("doneT").textContent=t(sent?"d7":"d1");$("doneP").textContent=t(sent?"d8":"d2");$("doneB").hidden=sent;$("doneB").style.display=sent?"none":"";$("text").textContent=body;$("copy").textContent=t("d4");
+ $("open").href="mailto:"+MAIL+"?subject="+encodeURIComponent("Yun 韵: "+topic)+"&body="+encodeURIComponent(body);return{topic,body}}
+$("ask").addEventListener("submit",async e=>{e.preventDefault();sent=false;const m=compose();
+ if(FORM_URL)try{const r=await fetch(FORM_URL,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({subject:m.topic,email:$("email").value,message:m.body})});sent=r.ok;compose()}catch{}
+ $("done").hidden=false;$("done").focus();if(sent){$("ask").reset();showItems()}});
+$("copy").onclick=async()=>{try{await navigator.clipboard.writeText($("text").textContent);$("copy").textContent=t("d5")}catch{$("copy").textContent=t("d6")}};
+
+/* ---------- Sound: plucked strings in D pentatonic, D2 to D6 ---------- */
+const N=21,midi=[...Array(N)].map((_,i)=>38+12*Math.floor(i/5)+[0,2,4,7,9][i%5]);
+let ac,out;const cache={};
+function audio(){if(!ac){const A=window.AudioContext||window.webkitAudioContext;if(!A)return null;ac=new A();out=ac.createGain();out.gain.value=.5;
+ const wet=ac.createConvolver(),wg=ac.createGain(),n=ac.sampleRate*2|0,ir=ac.createBuffer(2,n,ac.sampleRate);
+ for(let c=0;c<2;c++){const d=ir.getChannelData(c);for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/n,3.5)}
+ wet.buffer=ir;wg.gain.value=.35;const lim=ac.createDynamicsCompressor();out.connect(lim);out.connect(wet);wet.connect(wg);wg.connect(lim);lim.connect(ac.destination)}
+ if(ac.state!="running")ac.resume().catch(()=>{});return ac}
+function buf(i){if(cache[i])return cache[i];const sr=ac.sampleRate,f=440*2**((midi[i]-69)/12),b=.35,L=Math.round(sr/f-b),len=sr*3|0,B=ac.createBuffer(1,len,sr),y=B.getChannelData(0),x=[];
+ for(let k=0;k<L;k++)x[k]=Math.random()*2-1;for(let p=0;p<2;p++)for(let k=1;k<L;k++)x[k]=.5*x[k]+.5*x[k-1];
+ const q=Math.max(1,L*.13|0),g=.001**(1/(f*3.2));let pk=0;
+ for(let k=0;k<len;k++){y[k]=(k<L?x[k]-(k>=q?x[k-q]:0):0)+(k>L?g*((1-b)*y[k-L]+b*y[k-L-1]):0);pk=Math.max(pk,Math.abs(y[k]))}
+ const fade=sr*.4;for(let k=0;k<len;k++)y[k]*=Math.min(1,(len-k)/fade)/pk;
+ return cache[i]={B,r:f*(L+b)/sr}}
+function note(i,bend,at=0,vol=.6){if(!audio())return;const{B,r}=buf(i),s=ac.createBufferSource(),g=ac.createGain(),w=ac.currentTime+at,p=s.playbackRate,up=2**(2/12);s.buffer=B;g.gain.value=vol;
+ if(bend=="rise"){p.setValueAtTime(r/up,w);p.setValueAtTime(r/up,w+.07);p.linearRampToValueAtTime(r,w+.26)}
+ else if(bend=="fall"){p.setValueAtTime(r*up,w);p.setValueAtTime(r*up,w+.12);p.linearRampToValueAtTime(r,w+.42)}
+ else p.setValueAtTime(r,w);
+ if(bend)for(let k=0;k<14;k++)p.linearRampToValueAtTime(r*(k%2?.994:1.009),w+.5+k*.085);
+ s.connect(g);g.connect(out);s.start(w);return s}
+
+
+/* ---------- The gate, the lake and its 21 strings ---------- */
+const calm=matchMedia("(prefers-reduced-motion:reduce)").matches,stage=$("stage"),cv=$("water"),img=$("lakeimg"),plaque=stage.querySelector(".plaque");
+let p=0,goal=0,W=1,H=1,I=null,G=null,drops=[],last=null,gl,U={},shown=true,raf=0,t0=performance.now(),sh=0,zm=1,kk=1,ready=0,leaf=0,Q=1,slow=0,prev=0,odd=0,src="",shadeOK=false;
+const amp=new Float32Array(21),ab=new Uint8Array(24),tx=[];
+/* where things sit inside each painting: waterline, first and last string, bridge */
+const MAP={wide:{ax:.68,top:.752,bot:.975,br:.512},tall:{ax:.5,top:.755,bot:.975,br:.30}};
+function geo(){W=stage.clientWidth;H=stage.clientHeight;const tall=matchMedia("(max-aspect-ratio:9/10)").matches,m=tall?MAP.tall:MAP.wide,mid=matchMedia("(max-width:900px),(max-aspect-ratio:1/1)").matches,ar=tall?1080/2000:2400/1400;
+ const w=Math.max(W,H*ar),h=w/ar,c=getComputedStyle($("probe"));I={...m,w,h,x:(W-w)*(mid&&!tall?.5:m.ax),y:H-h};G={x:parseFloat(c.left),y:parseFloat(c.top),r:parseFloat(c.width)};
+ const b=mid?W*.92:Math.min(W*.56,H*.88);G.leaf=[-W*.07,mid?30:48,b]}
+const strY=i=>I.y+sh+I.h*(I.top+(I.bot-I.top)*Math.pow(i/20,1.3));
+/* everything on the first screen follows one number, p. Wall, gate, leaves and lake are one painting,
+   so the browser never has to stretch a layer while you scroll. */
+function place(){const z=Math.min(1,p/.74),e=z*z*(3-2*z);kk=Math.pow(Math.hypot(Math.max(G.x,W-G.x),Math.max(G.y,H-G.y))*1.08/G.r,e);sh=(G.y-(I.y+I.h*.575))*(1-e);zm=calm?1:1.08-.08*e;
+ const s=$("say"),o=Math.max(0,1-p*6);s.style.opacity=o;s.style.translate=`0 ${(-p*300).toFixed(1)}px`;s.style.visibility=o?"visible":"hidden";plaque.style.opacity=$("cue").style.opacity=Math.max(0,1-p*12);
+ $("eave").style.transform=`translate3d(0,${(-Math.min(.2,p)*1350).toFixed(1)}px,0)`;$("lake").style.opacity=Math.max(0,Math.min(1,(p-.64)/.16));if(!gl)$("plain-wall").style.opacity=p>.3?0:1}
+function head(){const v=$("events").getBoundingClientRect(),n=$("night").getBoundingClientRect().top<60||(v.top<60&&v.bottom>60),b=$("bar"),o=b.classList.contains("open"),past=$("home").hidden?scrollY>30:$("gate").getBoundingClientRect().bottom<H*.5,c=(n?"dark":past?"solid":!$("home").hidden&&p<.055?"roof":"")+(o?" open":"");if(b.className!=c)b.className=c}
+function scroll(){if(!$("home").hidden){const b=$("gate").getBoundingClientRect();goal=Math.max(0,Math.min(1,-b.top/Math.max(1,b.height-H)));if(calm)goal=goal<.3?0:1;if(Math.abs(goal-p)>.6||calm){p=goal;place()}}head();wake()}
+const FS=`precision highp float;uniform sampler2D T,S,A;uniform vec2 R;uniform vec4 I,G;uniform float t,show,D,zoom,ready,leaf,cnt;uniform vec2 L,C;uniform vec3 P[8],B;
+float h(vec2 p){p=fract(p*vec2(.1031,.1030));p+=dot(p,p.yx+33.33);return fract((p.x+p.y)*p.x);}float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+vec3 lake(vec2 s){s=C+(s-C)/zoom;vec2 u=(s-I.xy)/I.zw;float w=smoothstep(L.x-.035,L.x+.05,u.y);vec2 d=vec2(0.);float hi=0.;
+if(w>0.){float k=(u.y-L.x+.06);d.x+=w*(sin(u.y*150./(1.+k*4.)-t*.8+u.x*5.)*1.1+sin(u.y*71.-t*.5-u.x*8.)*1.3);d.y+=w*(n(vec2(u.x*9.,u.y*34.-t*.22))-.5)*2.6;
+for(int i=0;i<8;i++){if(float(i)>=cnt)break;vec2 q=s-P[i].xy;q.y*=2.7;float r=length(q),a=P[i].z,f=r-a*120.;if(abs(f)>150.)continue;float v=sin(f*.17)*exp(-abs(f)/34.)*exp(-a*.75)*smoothstep(0.,.1,a)*w;d+=q/(r+1.)*v*9.;hi+=v;}}
+vec3 c=texture2D(T,(s+d-I.xy)/I.zw).rgb+hi*.16;float lum=dot(c,vec3(.33));
+if(u.y>.16&&u.y<.66){float m=n(vec2(u.x*3.2-t*.022,u.y*7.))*.6+n(vec2(u.x*7.-t*.035,u.y*15.+4.))*.4;c=mix(c,vec3(.925,.94,.932),smoothstep(.16,.42,u.y)*smoothstep(.66,.5,u.y)*smoothstep(.45,.80,lum)*smoothstep(.30,.85,m)*.55);}
+float v=(u.y-L.x)/(L.y-L.x);if(show>0.&&v>-.05&&v<1.06){float i=floor(20.*pow(clamp(v,0.,1.),.76923)+.5),g=i/20.;float y=I.y+I.w*(L.x+(L.y-L.x)*pow(g,1.3)),x=s.x/R.x,a=texture2D(A,vec2((i+.5)/24.,.5)).r*6.;
+float o=a*sin(x*3.14159)*sin(t*(38.-g*12.)+x*5.)+d.y*.35;float ln=smoothstep(1.15,.25,abs(s.y-y-o)/(.55+g*.65));float five=step(.5,1.-abs(mod(i,5.)-1.));vec3 k=mix(vec3(.97,.985,.975),vec3(.10,.16,.18),smoothstep(.40,.66,lum));k=mix(k,vec3(.12,.42,.36),five*.85);
+c=mix(c,k,ln*show*smoothstep(0.,.05,x)*smoothstep(1.,.95,x)*(.5+min(a,4.)*.12));}
+return mix(vec3(.915,.932,.924),c,ready);}
+void main(){vec2 s=vec2(gl_FragCoord.x,R.y*D-gl_FragCoord.y)/D;vec2 o=(s-G.xy)/G.w;float r=length(o)/G.z,px=1./(D*G.w*G.z);vec3 c;
+float wall=smoothstep(1.-px,1.+px,r);c=wall<1.?lake(s):vec3(0.);
+if(r<1.){vec2 q=o/G.z+vec2(-.035,-.05);c*=1.-.30*smoothstep(.90,1.05,length(q-vec2(0.,0.)+vec2(.07,.10)*0.))*smoothstep(1.,3.,3.2/G.w);}
+if(wall>0.){vec2 w=G.xy+o;float far=length(w-G.xy)/max(R.x,R.y);vec3 k=mix(vec3(.910,.930,.921),vec3(.972,.980,.973),smoothstep(.12,.75,far));k+=(n(w*.05)-.5)*.010+(n(w*.6)-.5)*.007;
+float a=.028*sin(t*.42)+.010*sin(t*1.13+1.);vec2 z=w-B.xy,pv=vec2(B.z*.3,0.);z-=pv;z=vec2(z.x*cos(a)-z.y*sin(a),z.x*sin(a)+z.y*cos(a))+pv;vec2 lv=z/B.z;lv.x+=.004*sin(t*.9+lv.y*7.);if(lv.x>0.&&lv.x<1.&&lv.y>0.&&lv.y<1.)k=mix(k,vec3(.20,.27,.285),texture2D(S,lv).a*leaf);
+float e=1.085;k*=1.-.20*smoothstep(.10,0.,length(o/G.z-vec2(.016,.026))-e)*step(e,r);
+if(r<e+px){float g=clamp(.5+(o.x+o.y)/(G.z*2.9),0.,1.);vec3 b=mix(vec3(.60,.655,.66),vec3(.31,.37,.39),g);float an=atan(o.y,o.x)*5.8887;float id=floor(an);b*=.94+.12*h(vec2(id+40.,3.));b+=(n(w*.35)-.5)*.05;float f=abs(fract(an)-.5);b*=1.-.55*smoothstep(.5-.010-px*4.,.5-.004,f);
+b=mix(b,mix(vec3(.17,.215,.23),vec3(.62,.67,.665),g),smoothstep(1.018+px,1.018-px,r));b=mix(b,vec3(.80,.835,.825),smoothstep(e-.008-px,e-.008+px,r)*.7);k=mix(b,k,smoothstep(e-px,e+px,r));}
+c=mix(c,k,wall);}
+gl_FragColor=vec4(c,1.);}`;
+function init(){gl=cv.getContext("webgl",{antialias:false,alpha:false,powerPreference:"high-performance"});if(!gl)return;const pr=gl.createProgram();for(const[k,s]of[[gl.VERTEX_SHADER,"attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}"],[gl.FRAGMENT_SHADER,FS]]){const o=gl.createShader(k);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS)){console.warn(gl.getShaderInfoLog(o));gl=null;return}gl.attachShader(pr,o)}
+ gl.linkProgram(pr);gl.useProgram(pr);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);const a=gl.getAttribLocation(pr,"a");gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);
+ for(const k of["T","S","A","R","I","G","t","show","D","zoom","ready","leaf","cnt","L","C","P","B"])U[k]=gl.getUniformLocation(pr,k);
+ ["T","S","A"].forEach((k,i)=>{gl.uniform1i(U[k],i);gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,tx[i]=gl.createTexture());for(const w of[gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,w,gl.CLAMP_TO_EDGE);for(const w of[gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,w,i==2?gl.NEAREST:gl.LINEAR);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,1,1,0,gl.RGBA,gl.UNSIGNED_BYTE,new Uint8Array(4))})}
+const noGL=()=>{gl=null;stage.classList.add("nogl")};
+const up=(i,m,f)=>{gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,tx[i]);gl.texImage2D(gl.TEXTURE_2D,0,f,f,gl.UNSIGNED_BYTE,m)};
+cv.addEventListener("webglcontextlost",noGL);
+/* pictures are decoded off to the side first, so their arrival never interrupts scrolling */
+const leaves=new Image;leaves.src="bamboo.webp";
+async function load(){if(!gl||!img.complete||!img.naturalWidth||src==img.currentSrc)return;const now=src=img.currentSrc;try{await img.decode()}catch{}if(!gl||now!=src)return;try{up(0,img,gl.RGB);shadeOK=true;wake()}catch{noGL()}}
+function size(){if(!stage.clientWidth)return;geo();const D=Math.min(devicePixelRatio||1,1.5,Math.sqrt(2.3e6/(W*H)))*Q,w=Math.round(W*D),h=Math.round(H*D);if(cv.width!=w||cv.height!=h){cv.width=w;cv.height=h;if(gl)gl.viewport(0,0,w,h)}
+ scroll();place();paint(performance.now());load()}
+function paint(now){if(!gl||!I)return;const D=cv.width/W,P=new Float32Array(24),dd=drops.slice(-8);dd.forEach((d,i)=>P.set([d.x,d.y,Math.max(0,now-d.t)/1e3],i*3));for(let i=0;i<21;i++)ab[i]=Math.min(255,amp[i]/6*255);
+ gl.activeTexture(gl.TEXTURE2);gl.pixelStorei(gl.UNPACK_ALIGNMENT,1);gl.texImage2D(gl.TEXTURE_2D,0,gl.LUMINANCE,24,1,0,gl.LUMINANCE,gl.UNSIGNED_BYTE,ab);
+ gl.uniform2f(U.R,W,H);gl.uniform4f(U.I,I.x,I.y+sh,I.w,I.h);gl.uniform4f(U.G,G.x,G.y,G.r,kk);gl.uniform3f(U.B,...G.leaf);gl.uniform1f(U.t,calm?0:(now-t0)/1e3%3600);gl.uniform1f(U.D,D);gl.uniform1f(U.ready,ready*ready*(3-2*ready));gl.uniform1f(U.leaf,leaf);gl.uniform1f(U.cnt,dd.length);gl.uniform1f(U.show,Math.max(0,Math.min(1,(p-.52)/.2)));gl.uniform1f(U.zoom,zm);gl.uniform2f(U.L,I.top,I.bot);gl.uniform2f(U.C,W*.67,H);gl.uniform3fv(U.P,P);gl.drawArrays(gl.TRIANGLES,0,3)}
+function frame(now){raf=0;if(!shown||!I)return;let live=0;for(let i=0;i<21;i++){amp[i]*=.965;if(amp[i]>.05)live=1}drops=drops.filter(d=>now-d.t<6000);if(drops.length)live=1;
+ const dt=now-prev;prev=now;if(shadeOK&&ready<1){ready=calm?1:Math.min(1,ready+Math.min(dt,40)/1100);live=1}if(leaves.ok&&leaf<1){leaf=calm?1:Math.min(1,leaf+Math.min(dt,40)/1400);live=1}
+ if(Math.abs(goal-p)>.0004){p+=(goal-p)*(1-Math.exp(-Math.min(dt,50)/95));live=1;place();head()}else if(p!=goal){p=goal;place();head()}
+ /* a slow device gets a lighter picture instead of a stuttering one */
+ if(dt>27&&dt<200&&++slow>24&&Q>.45){Q*=.78;slow=0;size()}else if(dt<=20&&slow)slow--;
+ odd^=1;if(live||odd)paint(now);if(live||!calm)raf=requestAnimationFrame(frame)}
+function wake(){if(!raf&&shown){prev=performance.now();raf=requestAnimationFrame(frame)}}
+/* low strings near the shore you stand on, high strings far out */
+function hit(i,x,y){note(20-i,x<I.x+I.w*I.br?"rise":"",0,.5);if(!calm)amp[i]=6;const l=drops[drops.length-1],n=performance.now();if(!l||n-l.t>90)drops.push({x,y:strY(i),t:n});wake()}
+const near=y=>{let b=0;for(let i=1;i<21;i++)if(Math.abs(strY(i)-y)<Math.abs(strY(b)-y))b=i;return b};
+const pos=e=>{const r=cv.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+cv.addEventListener("pointerdown",e=>{const[x,y]=pos(e);if(y<strY(0)-14)return;last={y,x};hit(near(y),x,y);try{cv.setPointerCapture(e.pointerId)}catch{}});
+cv.addEventListener("pointermove",e=>{if(!last)return;const[x,y]=pos(e),a=Math.min(last.y,y),b=Math.max(last.y,y),s=[];for(let i=0;i<21;i++){const v=strY(i);if(v>a&&v<=b)s.push(i)}if(y<last.y)s.reverse();s.forEach(i=>hit(i,x,y));last={x,y}});
+for(const n of["pointerup","pointercancel","lostpointercapture"])cv.addEventListener(n,()=>{last=null;if(ac&&n=="pointerup")audio()});
+init();if(!gl)noGL();img.addEventListener("load",load);leaves.decode().then(()=>{if(gl){up(1,leaves,gl.RGBA);leaves.ok=1;wake()}}).catch(()=>{});
+let sw=0,shh=0;const ro=new ResizeObserver(()=>{if(stage.clientWidth!=sw||stage.clientHeight!=shh){sw=stage.clientWidth;shh=stage.clientHeight;size()}});ro.observe(stage);addEventListener("scroll",scroll,{passive:true});
+const io=new IntersectionObserver(e=>{shown=e[0].isIntersecting;wake()});io.observe(stage);size();
+
+/* ---------- Pages and menu ---------- */
+const jump=e=>scrollTo({top:e?e.getBoundingClientRect().top+scrollY-(e.id=="events"?0:60):0,behavior:"instant"});
+const close=()=>{$("bar").classList.remove("open");$("menu").setAttribute("aria-expanded",false);head()};
+function route(){const h=location.hash.slice(1),a=h=="about"||(h=="contact"&&$("home").hidden),was=$("home").hidden;$("home").hidden=a;$("about").hidden=!a;close();
+ if(h=="about"||(was&&!a)||h=="top")jump(h&&h!="top"&&h!="about"?$(h):null);if(!a)size();head()}
+addEventListener("hashchange",route);
+$("menu").onclick=()=>{const o=$("bar").classList.toggle("open");$("menu").setAttribute("aria-expanded",o)};
+$("nav").addEventListener("click",e=>{if(e.target.closest("a"))close()});
+addEventListener("keydown",e=>{if(e.key=="Escape")close()});
+if(location.hash.length>1)route();
+
+/* A short original phrase, first plain, then with the left hand */
+const TUNE=[[13,0,"rise"],[14,.55,""],[15,.95,"fall"],[13,1.75,""],[12,2.15,"rise"],[11,2.9,""],[10,3.4,"fall"]];
+let play=[],show=null;
+function phrase(y){if(!audio())return;play.forEach(s=>{try{s.stop()}catch{}});play=TUNE.map(([i,w,b])=>note(i,y?b:"",w+.05,.75));if(!calm){show={y,t:performance.now()+50};requestAnimationFrame(ink)}}
+$("plain").onclick=()=>phrase(false);$("bent").onclick=()=>phrase(true);
+
+/* The two pictures: seven notes alone, then the same notes with the left hand joining them into mountains */
+const LEN=4.3,TX=t=>.09+.82*t/LEN,PK=TUNE.map(([i,w,b])=>({t:w,h:.24+.40*(midi[i]-62)/12,b})),wob=(x,k)=>Math.sin(x*37+k)*.5+Math.sin(x*83+k*2.3)*.3+Math.sin(x*171+k*3.7)*.2;
+function ridge(t,k=0){const a=PK[0],z=PK[PK.length-1];let h;if(t<=a.t-.35||t>=z.t+.9)h=0;if(t<a.t)h=a.h*Math.max(0,1+(t-a.t)/.35)**1.3;else if(t>=z.t)h=z.h*Math.max(0,1-(t-z.t)/.9)**1.4;else{let i=0;while(PK[i+1].t<=t)i++;const A=PK[i],B=PK[i+1],u=(t-A.t)/(B.t-A.t);h=A.h+(B.h-A.h)*u-Math.min(A.h,B.h)*(.30+.22*(B.t-A.t))*Math.sin(Math.PI*u)**.85;if(A.b)h+=.016*Math.sin(u*(B.t-A.t)*30)*Math.sin(Math.PI*u)}
+ return h+(h>.02?wob(t,k)*.010:0)}
+function panel(id,yun,now){const c=$(id),w=c.clientWidth,h=c.clientHeight;if(!w)return;const D=Math.min(devicePixelRatio||1,2);if(c.width!=(w*D|0)||c.height!=(h*D|0)){c.width=w*D|0;c.height=h*D|0}const g=c.getContext("2d");g.setTransform(D,0,0,D,0,0);g.clearRect(0,0,w,h);
+ const on=show&&show.y==yun?(now-show.t)/1e3:LEN+2,base=h*.80,X=t=>w*TX(t),Y=v=>base-h*v,cut=X(Math.min(on,LEN+.4));
+ /* still water, running on from one picture into the other */
+ for(let i=0;i<5;i++){const y=base+h*(.012+i*i*.008),e=i*.05*w;const l=g.createLinearGradient(0,0,w,0),a=.42-i*.07;l.addColorStop(0,yun?`rgba(60,80,86,${a})`:"rgba(60,80,86,0)");l.addColorStop(yun?.75:.25,`rgba(60,80,86,${a})`);l.addColorStop(1,yun?"rgba(60,80,86,0)":`rgba(60,80,86,${a})`);g.strokeStyle=l;g.lineWidth=.9;g.beginPath();for(let x=yun?0:e;x<=(yun?w-e:w);x+=6)g.lineTo(x,y+Math.sin(x*.021+i*2)*.7);g.stroke()}
+ if(yun){g.save();g.beginPath();g.rect(0,0,cut,h);g.clip();
+  const shape=(k,s,d,top,bot,a)=>{g.beginPath();g.moveTo(0,base);for(let x=0;x<=w;x+=2){const t=(x/w-.09)/.82*LEN;g.lineTo(x,Y(Math.max(0,ridge(t+d,k)*s)))}g.lineTo(w,base);const l=g.createLinearGradient(0,Y(top),0,base);l.addColorStop(0,`rgba(34,50,55,${a})`);l.addColorStop(.42,`rgba(62,84,89,${a*.50})`);l.addColorStop(.86,"rgba(150,170,170,.05)");l.addColorStop(1,"rgba(150,170,170,0)");g.fillStyle=l;g.fill()};
+  shape(5,1.10,.17,.74,0,.17);shape(9,.80,-.24,.6,0,.26);shape(0,1,0,.66,0,.84);
+  /* dry brush marks running down from the ridge */
+  let q=7;const R=()=>(q=q*16807%2147483647)/2147483647;for(let i=0;i<w/3.2;i++){const t=R()*(LEN+.6)-.3,v=ridge(t);const l=h*v*(.18+.5*R()),b=R(),x=X(t);if(v<.06)continue;const y=Y(v)+3+R()*h*.05;g.strokeStyle=`rgba(${b>.55?"232,240,237":"20,32,36"},${.10+.16*R()})`;g.lineWidth=.6+R()*1.5;g.beginPath();g.moveTo(x,y);g.quadraticCurveTo(x+(R()-.5)*9,y+l*.5,x+(R()-.5)*20,y+l);g.stroke()}
+  /* the brush line itself */
+  g.lineCap="round";g.strokeStyle="#18242a";for(let t=-.34;t<LEN;t+=.012){const a=ridge(t),b=ridge(t+.014);if(a<.015&&b<.015)continue;g.globalAlpha=Math.min(1,.12+a*3.2);g.lineWidth=.5+1.7*Math.abs(wob(t*.35,2))+1.6*a;g.beginPath();g.moveTo(X(t),Y(a));g.lineTo(X(t+.014),Y(b));g.stroke()}
+  g.globalAlpha=1;
+  /* reflection */
+  g.globalAlpha=.20;g.beginPath();g.moveTo(0,base);for(let x=0;x<=w;x+=2){const t=(x/w-.09)/.82*LEN;g.lineTo(x+Math.sin(x*.4)*1.2,base+h*.26*ridge(t))}g.lineTo(w,base);const l=g.createLinearGradient(0,base,0,base+h*.17);l.addColorStop(0,"rgba(40,60,66,.95)");l.addColorStop(1,"rgba(40,60,66,0)");g.fillStyle=l;g.fill();g.globalAlpha=1;g.restore();
+  if(on<LEN){const t=on,v=Math.max(0,ridge(t));g.fillStyle="#18242a";g.beginPath();g.arc(X(t),Y(v),4,0,7);g.fill()}}
+ for(const n of PK){const a=on-n.t,x=X(n.t),y=Y(n.h),r=Math.max(4.5,w*.0085);if(a<0){g.strokeStyle="rgba(165,40,30,.35)";g.lineWidth=1;g.beginPath();g.arc(x,y,r,0,7);g.stroke();continue}
+  if(a<1.3){g.strokeStyle=`rgba(165,40,30,${.55*(1-a/1.3)})`;g.lineWidth=1.2;g.beginPath();g.arc(x,y,r+a*w*.04,0,7);g.stroke()}
+  g.fillStyle="#a5281e";g.beginPath();g.arc(x,y,r*(a<.18?1.7-a*3.9:1),0,7);g.fill();
+  g.fillStyle="rgba(165,40,30,.20)";g.beginPath();g.ellipse(x,base+h*n.h*.26+3,r*1.1,r*.42,0,0,7);g.fill()}}
+function ink(now){panel("ca",false,now);panel("cb",true,now);if(show){if(now-show.t>(LEN+1.4)*1e3)show=null;requestAnimationFrame(ink)}}
+const ri=new ResizeObserver(()=>{if(!show)ink(performance.now())});ri.observe($("ca"));ri.observe($("cb"));
+
+
+try{const s=localStorage.getItem("yun-lang");if(s=="zh"||s=="es")setLang(s)}catch{}
+
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
