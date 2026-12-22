@@ -390,6 +390,7 @@ function openGameVideo(island) {
   note.textContent = GV_HOW[how];
   note.dataset.how = how;
   document.getElementById('gvAsk').href = `mailto:rihannalyu@gmail.com?subject=${encodeURIComponent('Playing ' + title)}`;
+  document.getElementById('gvCase').href = island.dataset.case;
   gvVideo.poster = island.dataset.poster || '';
   gvVideo.src = island.dataset.video || island.dataset.demo;
   // show the demo at its own shape (the VR one is a tall headset recording)
@@ -438,6 +439,7 @@ document.querySelectorAll('.city-island[data-view]').forEach((island) => {
   island.addEventListener('click', () => {
     const url = island.dataset.view;
     if (!url) return;
+    document.getElementById('viewerCase').href = island.dataset.case;
     viewerNewtab.href = url;                  // lets the "Open in new tab" button pop out the PDF
     const pages = phoneArt.matches && /\.pdf($|[?#])/i.test(url);
     viewerOverlay.classList.toggle('is-pages', pages);

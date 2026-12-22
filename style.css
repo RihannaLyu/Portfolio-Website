@@ -4879,7 +4879,7 @@ body.is-deeplink :is(.models-page, .games-page, .flowers-page, .notes-page, .sof
   #dragonIsland  { --m-top: 30%; --m-left: 4%;  --m-w: 41vw; }
   #needleIsland  { --m-top: 39%; --m-left: 53%; --m-w: 40vw; }
   #bedroomIsland { --m-top: 60%; --m-left: 5%;  --m-w: 39vw; }
-  #endlessIsland { --m-top: 71%; --m-left: 54%; --m-w: 39vw; }
+  #endlessIsland { --m-top: 69%; --m-left: 54%; --m-w: 39vw; }
   .gv { padding: 16px 14px 22px; grid-template-rows: auto 1fr auto; }
   .gv-screen { width: 100%; }
   .gv-title { font-size: 1.7rem !important; }
@@ -5104,3 +5104,73 @@ body.is-deeplink :is(.models-page, .games-page, .flowers-page, .notes-page, .sof
 
 /* narrow phones: keep all the dock icons inside the screen */
 @media (max-width: 380px) { .os-dock { gap: 7px; padding: 8px 10px; } .dock-app { width: 42px; height: 42px; } }
+
+/* ═══════════════════════════════════════════════════════════
+   CASE STUDIES — a yellow button beside every work (PDFs in /case-studies)
+   Yellow always means "case study". Each .case-chip repeats its island's --top/--left/--w.
+   ═══════════════════════════════════════════════════════════ */
+.cs-ico { width: 1.25em; height: 1.25em; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.case-chip, .app-case, .case-link {
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px; white-space: nowrap; text-decoration: none;
+  font: 700 17px/1 var(--f-sans); color: #3A1F2B; background: #F6D58E; border: 2px solid #3A1F2B; border-radius: 999px;
+  padding: 10px 17px 10px 13px; box-shadow: 4px 4px 0 #3A1F2B; transition: translate 0.15s, box-shadow 0.15s, background 0.15s;
+  -webkit-tap-highlight-color: transparent;
+}
+.case-chip:hover, .app-case:hover, .case-link:hover { background: #FFE7A8; box-shadow: 6px 6px 0 #3A1F2B; translate: -2px -2px; }
+.case-chip:focus-visible, .app-case:focus-visible, .case-link:focus-visible { outline: 3px solid #C2416B; outline-offset: 3px; }
+
+.case-chip {
+  position: absolute; z-index: 3; pointer-events: none;
+  top: calc(var(--top) + var(--w) * 0.5); left: calc(var(--left) + var(--w) - 14px);
+}
+.case-lbj { left: calc(var(--left) - 128px); }      /* no room on its right: the button sits on the left */
+.case-kungfu, .case-needle, .case-endless { left: auto; right: 14px; }   /* right column: kept inside the sky */
+.case-nian { top: calc(var(--top) + var(--w) * 0.62); }
+.games-page.open .case-chip { pointer-events: auto; animation: riseIn 0.9s var(--ease) 0.6s both; }
+
+.app-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.app-actions .app-case { font-size: 14.5px; padding: 11px 18px 11px 14px; }
+.gv-how .case-link, .viewer-bar .case-link { font-size: 15px; box-shadow: 3px 3px 0 #3A1F2B; }
+
+@media (max-width: 768px) {
+  .games-page .case-chip {
+    font-size: 12.5px; gap: 5px; padding: 6px 12px 6px 9px; box-shadow: 2px 3px 0 #3A1F2B; width: 114px;
+    top: calc(var(--m-top) + var(--m-w) + 31px); left: calc(var(--m-left) + var(--m-w) / 2 - 57px); right: auto;
+  }
+  .case-chip::after { content: ""; position: absolute; inset: -6px -10px; }   /* easier to tap */
+  .games-page .case-chip:hover { translate: none; box-shadow: 2px 3px 0 #3A1F2B; }
+  .case-debate  { --m-top: 3%;  --m-left: 4%;  --m-w: 44vw; }                  /* same spots as the islands */
+  .case-lbj     { --m-top: 33%; --m-left: 50%; --m-w: 44vw; margin-top: 17px; } /* its label has two lines */
+  .case-nian    { --m-top: 63%; --m-left: 6%;  --m-w: 44vw; }
+  .case-city    { --m-top: 0%;  --m-left: 4%;  --m-w: 40vw; }
+  .case-kungfu  { --m-top: 9%;  --m-left: 54%; --m-w: 38vw; }
+  .case-dragon  { --m-top: 30%; --m-left: 4%;  --m-w: 41vw; }
+  .case-needle  { --m-top: 39%; --m-left: 53%; --m-w: 40vw; }
+  .case-bedroom { --m-top: 60%; --m-left: 5%;  --m-w: 39vw; }
+  .case-endless { --m-top: 69%; --m-left: 54%; --m-w: 39vw; }
+  .games-page:not([data-tab="videos"]) .island-zone-right .case-chip,
+  .games-page[data-tab="videos"] .island-zone-left .case-chip { pointer-events: none; }
+  /* both buttons stay in view at the bottom of the app sheet */
+  .app-info { padding-bottom: 0; }
+  .app-actions { position: sticky; bottom: 0; margin: 0 -20px; padding: 12px 24px calc(18px + env(safe-area-inset-bottom, 0px)) 20px; background: #FFFBF7; gap: 10px; }
+  .app-actions .app-case { width: 100%; }
+  .viewer-bar .case-link { font-size: 13px; padding: 8px 12px 8px 9px; margin-right: auto; }
+  .viewer-bar { gap: 8px; }
+  .viewer-newtab { white-space: nowrap; font-size: 11px !important; letter-spacing: 0.02em !important; padding: 8px 11px !important; }
+}
+@media (prefers-reduced-motion: reduce) { .games-page.open .case-chip { animation: none; } }
+
+/* short phone screens (browser bars showing): smaller islands, so every label and button has room */
+@media (max-width: 768px) and (max-height: 760px) {
+  #cityIsland,    .case-city    { --m-top: 0%;  --m-left: 11%; --m-w: 27vw; }
+  #kungfuIsland,  .case-kungfu  { --m-top: 7%;  --m-left: 60%; --m-w: 27vw; }
+  #dragonIsland,  .case-dragon  { --m-top: 32%; --m-left: 11%; --m-w: 27vw; }
+  #needleIsland,  .case-needle  { --m-top: 38%; --m-left: 60%; --m-w: 27vw; }
+  #bedroomIsland, .case-bedroom { --m-top: 64%; --m-left: 11%; --m-w: 27vw; }
+  #endlessIsland, .case-endless { --m-top: 68%; --m-left: 60%; --m-w: 27vw; }
+  #debateIsland,  .case-debate  { --m-top: 1%;  --m-left: 8%;  --m-w: 36vw; }
+  #lbjIsland,     .case-lbj     { --m-top: 29%; --m-left: 54%; --m-w: 36vw; }
+  #nianIsland,    .case-nian    { --m-top: 58%; --m-left: 8%;  --m-w: 36vw; }
+  .island-zone-right .city-island { width: var(--m-w); }
+  .island-zone-right .city-island-inner { width: max-content; position: relative; left: 50%; translate: -50% 0; }
+}

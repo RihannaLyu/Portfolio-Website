@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Rihanna Lyu — Portfolio</title>
   <!-- ?v= : bump the date after each update so phones fetch the new style.css + script.js together -->
-  <link rel="stylesheet" href="style.css?v=2026-12-22" />
+  <link rel="stylesheet" href="style.css?v=2026-12-22b" />
   <!-- the site's only two fonts: Cormorant Garamond (titles, handwritten notes) + DM Sans (body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -176,7 +176,7 @@
 
       <!-- LEFT: Interactive Builds (no data-game yet = not clickable; add when ready) -->
       <div class="island-zone island-zone-left">
-          <button class="city-island" id="lbjIsland" type="button"
+          <button class="city-island" id="lbjIsland" data-case="case-studies/lbj-power-of-small-things-case-study.pdf" type="button"
                 aria-label="Games and Guides for LBJ"
                 style="--top:34%; --left:55%; --w:307.26px" data-view="images/gamedesign/lbj.pdf">
           <span class="city-island-inner">
@@ -184,8 +184,9 @@
             <span class="city-island-tag">Games and Guides for LBJ</span>
           </span>
         </button>
+        <a class="case-chip case-lbj" href="case-studies/lbj-power-of-small-things-case-study.pdf" target="_blank" rel="noopener" aria-label="Read the Games and Guides for LBJ case study (PDF)" style="--top:34%; --left:55%; --w:307.26px"><svg class="cs-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg>Case study</a>
         
-        <button class="city-island" id="debateIsland" type="button"
+        <button class="city-island" id="debateIsland" data-case="case-studies/the-glorious-debate-case-study.pdf" type="button"
                 aria-label="The Glorious Debate"
                 style="--top:6%; --left:8%; --w:307.26px" data-view="images/gamedesign/debate.pdf">
           <span class="city-island-inner">
@@ -193,10 +194,11 @@
             <span class="city-island-tag">The Glorious Debate</span>
           </span>
         </button>
+        <a class="case-chip case-debate" href="case-studies/the-glorious-debate-case-study.pdf" target="_blank" rel="noopener" aria-label="Read the The Glorious Debate case study (PDF)" style="--top:6%; --left:8%; --w:307.26px"><svg class="cs-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg>Case study</a>
 
     
 
-        <button class="city-island" id="nianIsland" type="button"
+        <button class="city-island" id="nianIsland" data-case="case-studies/the-legend-of-nian-case-study.pdf" type="button"
                 aria-label="The Monster Nian"
                 style="--top:54%; --left:8%; --w:307.26px" data-view="images/gamedesign/nian.pdf">
           <span class="city-island-inner">
@@ -204,55 +206,62 @@
             <span class="city-island-tag">The Monster Nian</span>
           </span>
         </button>
+        <a class="case-chip case-nian" href="case-studies/the-legend-of-nian-case-study.pdf" target="_blank" rel="noopener" aria-label="Read the The Monster Nian case study (PDF)" style="--top:54%; --left:8%; --w:307.26px"><svg class="cs-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg>Case study</a>
       </div>
 
       <!-- RIGHT: Video Games -->
       <div class="island-zone island-zone-right">
-        <button class="city-island" id="cityIsland" type="button" aria-label="Second Chance" data-game="images/gamedesign/secondchance/index.html"
+        <button class="city-island" id="cityIsland" data-case="case-studies/second-chance-case-study.pdf" type="button" aria-label="Second Chance" data-game="images/gamedesign/secondchance/index.html"
                 style="--top:0%; --left:4%; --w:262px">
           <span class="city-island-inner">
             <span class="island-float"><span class="island-shadow" aria-hidden="true"></span><img decoding="async" class="city-island-img" data-src="images/gamedesign/cityisland-painted.png" alt="" /></span>
             <span class="city-island-tag">Second Chance</span>
           </span>
         </button>
-        <button class="city-island" id="kungfuIsland" type="button" aria-label="Kung Fu Master" data-how="desktop" data-video="images/3Dmodels/kungfumaster.mp4" data-poster="images/3Dmodels/kungfumaster.jpg"
+        <a class="case-chip case-city" href="case-studies/second-chance-case-study.pdf" target="_blank" rel="noopener" aria-label="Read the Second Chance case study (PDF)" style="--top:0%; --left:4%; --w:262px"><svg class="cs-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg>Case study</a>
+        <button class="city-island" id="kungfuIsland" data-case="case-studies/kung-fu-master-case-study.pdf" type="button" aria-label="Kung Fu Master" data-how="desktop" data-video="images/3Dmodels/kungfumaster.mp4" data-poster="images/3Dmodels/kungfumaster.jpg"
                 style="--top:2%; --left:55%; --w:250px">
           <span class="city-island-inner">
             <span class="island-float"><span class="island-shadow" aria-hidden="true"></span><img decoding="async" class="city-island-img" data-src="images/thumbs/gamedesign/kungfuisland-painted.png" alt="" /></span>
             <span class="city-island-tag">Kung Fu Master</span>
           </span>
         </button>
+        <a class="case-chip case-kungfu" href="case-studies/kung-fu-master-case-study.pdf" target="_blank" rel="noopener" aria-label="Read the Kung Fu Master case study (PDF)" style="--top:2%; --left:55%; --w:250px"><svg class="cs-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg>Case study</a>
         <!-- the VR world, rebuilt to walk around in the browser (the VR demo video is inside it) -->
-        <button class="city-island" id="dragonIsland" type="button" aria-label="Dragon Door" data-game="images/gamedesign/dragondoor/index.html" data-demo="images/3Dmodels/dragondoor.mp4" data-poster="images/3Dmodels/thumbnaildragon.jpg" data-how="vr"
+        <button class="city-island" id="dragonIsland" data-case="case-studies/dragon-door-case-study.pdf" type="button" aria-label="Dragon Door" data-game="images/gamedesign/dragondoor/index.html" data-demo="images/3Dmodels/dragondoor.mp4" data-poster="images/3Dmodels/thumbnaildragon.jpg" data-how="vr"
                 style="--top:32%; --left:5%; --w:262px">
           <span class="city-island-inner">
             <span class="island-float"><span class="island-shadow" aria-hidden="true"></span><img decoding="async" class="city-island-img" data-src="images/gamedesign/dragonisland-painted.png?v=2" alt="" /></span>
             <span class="city-island-tag">Dragon Door</span>
           </span>
         </button>
+        <a class="case-chip case-dragon" href="case-studies/dragon-door-case-study.pdf" target="_blank" rel="noopener" aria-label="Read the Dragon Door case study (PDF)" style="--top:32%; --left:5%; --w:262px"><svg class="cs-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg>Case study</a>
         <!-- Needle in a Haystack: the VR house, rebuilt to walk around in the browser - you shrink along the trail like in the game (the VR demo video is inside it) -->
-        <button class="city-island" id="needleIsland" type="button" aria-label="Needle in a Haystack" data-game="images/gamedesign/needleinahaystack/index.html" data-demo="images/3Dmodels/needleinahaystack.mp4" data-poster="images/3Dmodels/needleinahaystack.jpg" data-how="vr"
+        <button class="city-island" id="needleIsland" data-case="case-studies/needle-in-a-haystack-case-study.pdf" type="button" aria-label="Needle in a Haystack" data-game="images/gamedesign/needleinahaystack/index.html" data-demo="images/3Dmodels/needleinahaystack.mp4" data-poster="images/3Dmodels/needleinahaystack.jpg" data-how="vr"
                 style="--top:33%; --left:55%; --w:258px">
           <span class="city-island-inner">
             <span class="island-float"><span class="island-shadow" aria-hidden="true"></span><img decoding="async" class="city-island-img" data-src="images/gamedesign/needleisland-painted.png" alt="" /></span>
             <span class="city-island-tag">Needle in a Haystack</span>
           </span>
         </button>
+        <a class="case-chip case-needle" href="case-studies/needle-in-a-haystack-case-study.pdf" target="_blank" rel="noopener" aria-label="Read the Needle in a Haystack case study (PDF)" style="--top:33%; --left:55%; --w:258px"><svg class="cs-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg>Case study</a>
         <!-- Shirley's master suite (Second Chance), rebuilt to walk around in the browser (its demo video is inside) -->
-        <button class="city-island" id="bedroomIsland" type="button" aria-label="Master Bedroom" data-game="images/gamedesign/masterbedroom/index.html" data-demo="images/3Dmodels/masterbedroom.mp4" data-poster="images/3Dmodels/masterbedroom.jpg" data-how="desktop"
+        <button class="city-island" id="bedroomIsland" data-case="case-studies/master-bedroom-case-study.pdf" type="button" aria-label="Master Bedroom" data-game="images/gamedesign/masterbedroom/index.html" data-demo="images/3Dmodels/masterbedroom.mp4" data-poster="images/3Dmodels/masterbedroom.jpg" data-how="desktop"
                 style="--top:65%; --left:4%; --w:250px">
           <span class="city-island-inner">
             <span class="island-float"><span class="island-shadow" aria-hidden="true"></span><img decoding="async" class="city-island-img" data-src="images/gamedesign/bedroomisland-painted.png?v=2" alt="" /></span>
             <span class="city-island-tag">Master Bedroom</span>
           </span>
         </button>
-        <button class="city-island" id="endlessIsland" type="button" aria-label="Endless City" data-how="desktop" data-video="images/3Dmodels/endlesscity.mp4" data-poster="images/3Dmodels/endlesscity.jpg"
+        <a class="case-chip case-bedroom" href="case-studies/master-bedroom-case-study.pdf" target="_blank" rel="noopener" aria-label="Read the Master Bedroom case study (PDF)" style="--top:65%; --left:4%; --w:250px"><svg class="cs-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg>Case study</a>
+        <button class="city-island" id="endlessIsland" data-case="case-studies/endless-city-case-study.pdf" type="button" aria-label="Endless City" data-how="desktop" data-video="images/3Dmodels/endlesscity.mp4" data-poster="images/3Dmodels/endlesscity.jpg"
                 style="--top:67%; --left:55%; --w:250px">
           <span class="city-island-inner">
             <span class="island-float"><span class="island-shadow" aria-hidden="true"></span><img decoding="async" class="city-island-img" data-src="images/gamedesign/endlessisland-painted.png?v=3" alt="" /></span>
             <span class="city-island-tag">Endless City</span>
           </span>
         </button>
+        <a class="case-chip case-endless" href="case-studies/endless-city-case-study.pdf" target="_blank" rel="noopener" aria-label="Read the Endless City case study (PDF)" style="--top:67%; --left:55%; --w:250px"><svg class="cs-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg>Case study</a>
       </div>
 
       <!-- demo player for builds that can't run in a browser (Unity / VR): the demo at full size,
@@ -265,6 +274,7 @@
         <div class="gv-stage"><div class="gv-screen" id="gvScreen"><video class="gv-video" id="gvVideo" playsinline controls preload="auto"></video></div></div>
         <div class="gv-how">
           <p class="gv-note" id="gvNote"></p>
+          <a class="case-link" id="gvCase" href="#" target="_blank" rel="noopener"><svg class="cs-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg>Read the case study</a>
           <a class="gv-ask" id="gvAsk" href="mailto:rihannalyu@gmail.com">Ask to play ✉</a>
         </div>
       </div>
@@ -497,7 +507,8 @@
                 <p class="app-no">01</p>
                 <h2 class="app-name">Rihanna's Color Studio</h2>
                 <p class="app-desc">Find your color season from one selfie. Your photo never leaves your phone.</p>
-                <a class="app-open" href="software/color-studio/index.html" target="_blank" rel="noopener">Open the app <span aria-hidden="true">&#8599;</span></a>
+                <div class="app-actions"><a class="app-open" href="software/color-studio/index.html" target="_blank" rel="noopener">Open the app <span aria-hidden="true">&#8599;</span></a>
+                <a class="app-case" href="case-studies/color-studio-case-study.pdf" target="_blank" rel="noopener"><svg class="cs-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg>Read the case study</a></div>
               </div>
             </div>
           </article>
@@ -512,7 +523,8 @@
                 <p class="app-no">02</p>
                 <h2 class="app-name">Rihanna's OOTD Studio</h2>
                 <p class="app-desc">A hand-drawn outfit for every day, picked by your city's weather, holidays and trends.</p>
-                <a class="app-open" href="software/ootd-studio/index.html" target="_blank" rel="noopener">Open the app <span aria-hidden="true">&#8599;</span></a>
+                <div class="app-actions"><a class="app-open" href="software/ootd-studio/index.html" target="_blank" rel="noopener">Open the app <span aria-hidden="true">&#8599;</span></a>
+                <a class="app-case" href="case-studies/ootd-studio-case-study.pdf" target="_blank" rel="noopener"><svg class="cs-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg>Read the case study</a></div>
               </div>
             </div>
           </article>
@@ -528,7 +540,8 @@
                 <h2 class="app-name">Alvin Paper Works</h2>
                 <p class="app-desc">A portfolio website for my younger brother Alvin, who makes paper figures and working paper tools small enough to sit on a fingertip. Scroll to zoom from his hand down to one fingertip, then browse his work.</p>
                 <p class="app-credit"><strong>Who made what:</strong> I designed and coded the website. The paper crafts, photos, videos and the artist mark are all Alvin's work.</p>
-                <a class="app-open" href="https://rihannalyu.github.io/alvin-paper-works/" target="_blank" rel="noopener">Visit the website <span aria-hidden="true">&#8599;</span></a>
+                <div class="app-actions"><a class="app-open" href="https://rihannalyu.github.io/alvin-paper-works/" target="_blank" rel="noopener">Visit the website <span aria-hidden="true">&#8599;</span></a>
+                <a class="app-case" href="case-studies/alvin-paper-works-case-study.pdf" target="_blank" rel="noopener"><svg class="cs-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg>Read the case study</a></div>
               </div>
             </div>
           </article>
@@ -543,7 +556,8 @@
                 <p class="app-no">04 &middot; Website</p>
                 <h2 class="app-name">Yun Guzheng Studio</h2>
                 <p class="app-desc">The website for my guzheng lessons and live performances. Step through a moon gate to a misty lake, then play the water: it has 21 strings. In English, Chinese and Spanish.</p>
-                <a class="app-open" href="software/yun/index.html" target="_blank" rel="noopener">Visit the website <span aria-hidden="true">&#8599;</span></a>
+                <div class="app-actions"><a class="app-open" href="software/yun/index.html" target="_blank" rel="noopener">Visit the website <span aria-hidden="true">&#8599;</span></a>
+                <a class="app-case" href="case-studies/yun-guzheng-studio-case-study.pdf" target="_blank" rel="noopener"><svg class="cs-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg>Read the case study</a></div>
               </div>
             </div>
           </article>
@@ -824,6 +838,7 @@
   <!-- INTERACTIVE BUILDS VIEWER (PDFs + embedded links) -->
   <div class="viewer-overlay" id="viewerOverlay">
     <div class="viewer-bar">
+      <a class="case-link" id="viewerCase" href="#" target="_blank" rel="noopener"><svg class="cs-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg>Read the case study</a>
       <a class="viewer-newtab" id="viewerNewtab" href="#" target="_blank" rel="noopener">Open in new tab &#8599;</a>
       <button class="viewer-close" id="viewerClose" aria-label="Close">&#10005;</button>
     </div>
@@ -835,7 +850,7 @@
   </div></div><!-- /#stage /#viewport -->
   <script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }</script>
   <script src="pageload.js"></script>
-  <script src="script.js?v=2026-12-21"></script>
+  <script src="script.js?v=2026-12-22"></script>
   <script src="experience.js?v=2026-11-22"></script>
   <script type="module" src="models3d.js?v=2026-12-01"></script>
   <script>
