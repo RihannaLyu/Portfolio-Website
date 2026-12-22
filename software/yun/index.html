@@ -59,15 +59,15 @@ nav .btn{display:none}#menu{display:none;min-height:44px;padding:0 4px 0 12px;ba
 <main id="top">
 <div id="home">
 <style>
-#gate{height:260vh;position:relative;--x:67vw;--y:60svh;--r:min(30svh,25vw)}
+#gate{height:260vh;position:relative;--x:67vw;--y:60svh;--r:min(30svh,23vw)}
 .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#f1f5f3}
 .stage picture{display:none}#water{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:pointer;user-select:none;-webkit-user-select:none}
-.nogl picture{display:block}.nogl picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 100%}.nogl #water{display:none}.nogl #plain-wall{position:absolute;inset:0;background:radial-gradient(circle at var(--x) var(--y),transparent var(--r),#6f7e82 calc(var(--r) + 1px),#6f7e82 calc(var(--r)*1.08),#eef2f0 calc(var(--r)*1.08 + 1px))}
+.nogl picture{display:block}.nogl picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 100%}.nogl #water{display:none}.nogl #plain-wall{position:absolute;inset:0;background:url(bamboo.webp) -7vw 48px/min(56vw,88svh) no-repeat,radial-gradient(circle at var(--x) var(--y),transparent var(--r),#6f7e82 calc(var(--r) + 1px),#6f7e82 calc(var(--r)*1.08),#eef2f0 calc(var(--r)*1.08 + 1px))}
 #probe{position:absolute;left:var(--x);top:var(--y);width:var(--r);height:0;visibility:hidden}
 #eave{will-change:transform}
 .cope{position:absolute;left:0;top:0;width:100%;height:128px;background:url(roof.webp) 50% 0/352px 128px repeat-x;pointer-events:none}
 .plaque{position:absolute;left:var(--x);top:calc(var(--y) - var(--r)*1.1 - 13px);transform:translate(-50%,-100%);width:auto;height:min(5.6svh,50px);padding:5px 14px;border:1px solid #98a6a6;outline:1px solid #c5cecc;outline-offset:3px;background:#f1f4f2;fill:#2b373b}
-#say{position:absolute;left:max(6vw,22px);top:57svh;transform:translateY(-50%);width:min(35vw,540px);display:grid;gap:20px;will-change:opacity,translate}#say .mark{height:min(37svh,24vw,400px);width:auto;aspect-ratio:88/94;margin:0 0 6px -10px;justify-self:start}#say h1{font-size:clamp(31px,3.4vw,54px)}#say p{font-size:20px;line-height:1.6;max-width:24em}
+#say{position:absolute;left:max(6vw,22px);top:57svh;transform:translateY(-50%);width:min(35vw,540px);display:grid;gap:20px;will-change:opacity,translate}#say .mark{height:min(37svh,24vw,400px);width:auto;aspect-ratio:88/94;margin:0 0 6px -10px;justify-self:start}#say h1{font-size:clamp(29px,3.3vw,54px)}#say p{font-size:20px;line-height:1.6;max-width:24em}
 #lake{position:absolute;left:0;right:0;top:clamp(84px,14vh,150px);text-align:center;opacity:0;pointer-events:none;padding:0 22px;display:grid;gap:10px;justify-items:center}#lake p{max-width:min(100%,23em);line-height:1.55}#lake h2{font-size:clamp(29px,2.8vw,42px)}#cue{position:absolute;left:var(--x);bottom:calc((100svh - var(--y) - var(--r)*1.1)/2 - 14px);transform:translateX(-50%);font-size:16px;color:var(--soft);white-space:nowrap}
 @media(max-width:900px),(max-aspect-ratio:1/1){#gate{--x:50vw;--y:75svh;--r:min(39vw,21svh)}.plaque{display:none}#say{top:114px;transform:none;width:auto;right:22px;gap:14px}#say p{font-size:17px;line-height:1.5}#say .line{display:none}#say .mark{height:13svh;margin:0 0 -2px -5px}#cue{display:none}}
 @media(max-width:900px) and (max-height:770px),(max-aspect-ratio:1/1) and (max-height:770px){#cue{display:none}#gate{--y:78.5svh;--r:min(39vw,18svh)}#say{top:108px;gap:8px}#say p{font-size:16px}}
