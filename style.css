@@ -5101,3 +5101,6 @@ body.is-deeplink :is(.models-page, .games-page, .flowers-page, .notes-page, .sof
 }
 @keyframes m3HintOut { to { opacity: 0; } }
 @media (max-width: 768px) { .m3-hint { font-size: 12px; white-space: normal; text-align: center; width: max-content; max-width: 86%; } }
+
+/* narrow phones: keep all the dock icons inside the screen */
+@media (max-width: 380px) { .os-dock { gap: 7px; padding: 8px 10px; } .dock-app { width: 42px; height: 42px; } }
